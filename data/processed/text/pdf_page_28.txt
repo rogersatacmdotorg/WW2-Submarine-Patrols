@@ -1,0 +1,44 @@
+BLUEFISH    CM HENDERSON     S F  5074  6284 53   4   2    7000                 222 5
+GUITARRO    ED HASKINS       S P  5074  6274 51   3   3   21200                 363 1
+NARWHAL     JC TITUS         S F  5074  6094 33   2               2     8000    16711
+RATON       JW DAVIS         S F  5104  6234 46  10   5    7200   1    10000    270 4
+GROWLER     TB OAKLEY JR     S P  5144  7164 64   2   1   10000   1      600    215 9
+PILOTFISH   RH CLOSE         N P  5164  7044 49                                 386 1
+PINTADO     BA CLAREY        S P  5164  7014 46   5   4   31000   1     6300    387 1
+SHARK 2     EN BLAKELY       S P  5164  6174 32   5   4   32200   1     5600    314 1
+HADDO       CW NIMITZ JR     N F  5184  7164 59             500                 255 5
+GAR         GW LAUTRUP JR    S P  5204  7094 47   2   1     900   1      500    20612
+BARB        EB FLUCKEY       S P  5214  7094 49   6   5   37500                 220 8
+FLIER       JD CROWLEY       S T  5214  7054 44   6   4   19500   2    13500    250 1
+GROUPER     FH WAHLIG        S P  5224  7104 50   3   1    3500   1     2000    214 9
+SWORDFISH   KE MONTROSS      S P  5224  7094 49   3   2    7000          400    19312
+HAKE        JC BROACH        S F  5234  7114 50   5   3   14500   1    10000    256 5
+PIPEFISH    WN DERAGON       N P  5244  7154 52                               1 388 1
+BATFISH     JK FYFE          S P  5264  7074 43   7   4    9500                 310 3
+HARDER      SD DEALEY        S F  5264  7104 45   6   5    8500                 257 5
+REDFIN      MH AUSTIN        S F  5264  7144 47   4   2   16100   1     9300    272 3
+SNAPPER     WW WALKER        N P  5264  7214 56                                 18510
+STINGRAY    SC LOOMIS JR     N P  5264  7094 45                               5 18611
+BASHAW      RE NICHOLS       S F  5274  7164 50   2   1    5700   1     4400    241 2
+HERRING     D  ZABRISKIE JR    P  5274  * *       3   3    8200                 233 8
+ARCHERFISH  WH WRIGHT        S P  5284  7154 48   4   1    1400   2    12000  1 311 3
+GOLET       JS CLARK           P  5284  * *                                     361 2
+ALBACORE    JW BLANCHARD     S P  5294  7154 48   2   2   30800                 218 9
+NAUTILUS    GA SHARP         S F  5294  6114 13                                 168 9
+WHALE       JB GRADY         S P  5294  7164 50   2               2    14000    239 8
+FINBACK     JL JORDAN        N P  5304  7214 50                                 230 9
+
+BREAM       WG CHAPPLE       S B  6014  6274 29   3               3    12000    243 1
+CAVALLA     HJ KOSSLER       S P  6014  8034 64   1   1   29900                 244 1
+FLOUNDER    JE STEVENS       S B  6034  7114 39   1   1    4000                 251 2
+PAMPANITO   PE SUMMERS       N P  6034  7234 50   2               1     5100    383 2
+SEAHORSE    SD CUTTER        S P  6034  7194 47   7   6   37000   1     4000    304 5
+PLAICE      CB STEVENS JR    S P  6044  7254 52   5   4   18900                 390 1
+SEAWOLF     RB LYNCH         S P  6044  7064 32                               2 19713
+JACK        AE KRAPF         S F  6054  7144 39   7   4   25000   3    12000    259 5
+PADDLE      BH NOWELL        S F  6054  7294 54   3   1    1200   1     7500    263 4
+BANG        AR GALLAHER      S P  6064  8024 58   5   3   24000   1     7500    385 2
+HAMMERHEAD  JC MARTIN        S P  6064  8174 65   5   1    8700   2    12400    364 1
+TINOSA      DF WEISS         S P  6074  7304 54   4   2   19000                 283 7
+SEALION 2   ET REICH         S P  6084  7224 42   9   4   19700                 315 1
+TANG        RH OKANE         S P  6084  7144 36   9   8   56000                 306 3

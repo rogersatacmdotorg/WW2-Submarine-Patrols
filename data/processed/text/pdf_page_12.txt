@@ -1,0 +1,41 @@
+GUARDFISH   TB KLAKRING      S P  9302 11282 59   3   2   15400   1     7200    217 2
+HALIBUT     PH ROSS          N D 10022 10232 21   1                             232 2
+SILVERSIDES CC BURLINGAME    S T 10022 11252 54   2   2   10800                 236 3
+GRAYBACK    EC STEPHAN       S B 10062 11162 41   8   2   15200   1     8500    208 4
+SEAWOLF     FB WARDER        S F 10072 12012 55   6   3   16800   1     5000    197 7
+GUDGEON     WS STOVALL JR    S B 10082 12012 54   5   3   22000   1     7500    211 5
+S 32        MG SCHMIDT       S D 10082 10272 19   2               1     6000    137 5
+TAUTOG      JH WILLINGHAM JR S F 10082 11212 44   6   1    5100   1     3000    199 4
+POLLACK     RE PALMER        N P 10102 11292 49                                 180 4
+SALMON      EB MCKINNEY      S F 10102 12072 58   5   1    6100   3    18000    182 5
+HADDOCK     AH TAYLOR        S P 10112 12042 54   8   3   24000   2    27500    231 2
+DOLPHIN     RL RUTTER        N P 10122 12052 51                                 169 3
+PLUNGER     DC WHITE         S P 10122 11082 27   1               1     5200    179 3
+S 31        RF SELLARS       S D 10132 11102 28   1   1    3000                 136 5
+TAMBOR      SH AMBRUSTER     S F 10142 11212 38   4   1   10000                 198 4
+S 33        WP SCHOENI       N D 10152 11112 27                                 138 4
+BLACKFISH   JF DAVIDSON      S A 10192 11272 37   1               1     7000    221 1
+GRAYLING    JE LEE           S P 10192 12132 55   5   1    5300   1     9000    209 4
+GUNNEL      JS MCCAIN JR     S A 10192 12072 49                                 253 1
+S 37        TS BASKETT       N B 10192 11152 28                                 142 7
+S 40        FM GAMBACORTA    N B 10192 11182 30                                 145 7
+S 45        RH CALDWELL JR   N B 10192 11172 28                                 156 3
+SHAD        EJ MACGREGOR     S A 10192 11232 35                                 235 1
+BARB        JR WATERMAN      S A 10202 11252 36                                 220 1
+S 42        HK NAUMAN        S B 10202 11162 27   1               1     1500    153 4
+S 47        FE HAYLER        S B 10202 11172 28   1               1     7100    158 4
+HERRING     RW JOHNSON       S A 10212 11252 35   1   1    7000                 233 1
+GROWLER     HW GILMORE       N B 10222 12102 49                                 215 3
+S 18        GH BROWNE        N D 10222 11202 29                                 123 6
+SNAPPER     AR ST ANGELO     N B 10222 12232                                    185 5
+TARPON      TL WOGAN         N P 10222 12032 42   2                             175 5
+S 34        RA KEATING JR    N D 10232 11212 29                                 139 4
+SEAL        KC HURD          S F 10242 11302 37   1   1    5500                 183 5
+WHALE       JB AZER          S P 10252 11102 32   7   1    9400   3    18100    239 1
+S 35        HS MONROE        N D 10262 11252 30                                 140 4
+STINGRAY    RJ MOORE         N P 10262 12202 55   5               1     7500    186 5
+TROUT       LP RAMAGE        N B 10262 11232 28   1                             202 6
+FLYINGFISH  GR DONAHO        S B 10272 12162 50   4   2    3000                 229 3
+GRENADIER   BL CARR          S F 10292 12102 58   1                             210 4
+SWORDFISH   CC SMITH         S B 10302 12192 50   2   1    4400   1     6300    193 6
+SAURY       LS MEWHINNEY     N B 10312 12212 51   4                             189 5

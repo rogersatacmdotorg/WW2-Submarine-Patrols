@@ -1,0 +1,37 @@
+SILVERSIDES JC NICHOLS       N P 12224  2125 50   1               1     6800    23612
+KINGFISH    TE HARPER        S P 12234  2015 40   2   2   15500                 23410
+BESUGO      TL WOGAN         S F 12244  2155 53   4   2   11000 0.5     2500    321 3
+BOARFISH    RL GROSS         S F 12244  2155 52   8 1.5    9800                 327 1
+HARDHEAD    FA GREENUP       S F 12244  2155 53   2   1    2500                 365 3
+SNOOK       JF WALLING       N P 12254  2175 54                                 279 8
+THREADFIN   JJ FOOTE         S P 12254  2165 54   2   1    2000                 410 1
+GREENLING   JD GERWICK       N P 12264  2105 45                                 21312
+POGY        PG MOLTENI JR    N P 12274  2115 46   3                             266 8
+TRIGGER     FJ HARLFINGER II N P 12284  2035 37                                 23711
+CABILAN     WB PARHAM        N F 12294  2155 48                                 252 4
+PERCH 2     BC HILLS         N F 12294  2155 59                                 313 4
+PICUDA      ET SHEPARD       S P 12294  2155 48   7   3   22500   2    15000    382 5
+QUEENFISH   CE LOUGHLIN      S P 12294  1295 32   6   1   10100                 393 3
+BATFISH     JK FYFE          S P 12304  3035 61   4   3    4500          200    310 6
+CHARR       FD BOYLE         N F 12304  3035 63                               1 328 1
+PARCHE      WW MCCRORY       S P 12304  2205 53   3   1    2000   2    10500    384 4
+DEVILFISH   EC STEPHAN       N P 12314  2135 41                                 292 1
+BLACKFISH   RF SELLARS       N P  1015  2215 50             300          700    22110
+RONQUIL     RB LANDER        S P  1015  2145 43   1   1   10100                 396 3
+BANG        AR GALLAHER      N P  1025  2245 50   1                             385 5
+BLACKFIN    WL KITCH         S F  1025  2155 45   2   1    1500   1    10000    322 2
+BURRFISH    MH LYTLE         N P  1035  2245 48                                 312 5
+NAUTILUS    W  MICHAEL       S F  1035  1305 28                                 16814
+SENNET      GE PORTER        S P  1055  1315 25   9   1     500   1      500    408 1
+ATULE       JH MAURER        S P  1065  3075 59   1   1    6700                 403 2
+JALLAO      JB ICENHOWER     N P  1065  3265 65   6                             368 2
+POMPON      SH GIMBER        N P  1065  2115 34                                 267 7
+SPADEFISH   GW UNDERWOOD     S P  1065  2135 38   7   4   16400   1     7500    411 3
+TUNA        EF STEFFANIDES JRS F  1065  3135 64                                 20313
+ARCHERFISH  JF ENRIGHT       S P  1105  3035 49   1   1    1100                 311 6
+STINGRAY    HF STONER        S F  1115  2235 34                                 18616
+HAKE        FE HAYLER        N F  1125  3135 61                                 256 8
+FLOUNDER    JE STEVENS       N F  1145  2255 42                                 251 5
+PARGO       DB BELL          S F  1155  3135 54   5   3   14800                 264 7
+SUNFISH     EE SHELBY        N P  1155  2275 37                                 28110
+BLOWER      JH CAMPBELL      N F  1175  3195 60   2                             325 1

@@ -1,0 +1,43 @@
+RUNNER 1    FW FENNO JR      S P  4013  5063 35   2               1     4800    275 2
+PETO        WT NELSON        N B  4023  5203 48   1                             265 1
+STINGRAY    RJ MOORE         S P  4023  5173 46   2   1    7500                 186 7
+SEAWOLF     RL GROSS         S P  4033  5033 30   5   3   13100                 197 8
+THRESHER    H  HULL          N F  4043  5233 50   3                             200 8
+BLACKFISH   JF DAVIDSON      N A  4053  5143 39                                 221 4
+SCORPION    WN WYLIE         S P  4053  5083 33   6   3   13100   1     7500    278 1
+ALBACORE    RC LAKE          N B  4063  5263 50   2                             218 4
+PERMIT      WG CHAPPLE       S P  4063  5253 49   4   2   15000   2    13400    178 8
+HAKE        JC BROACH        N A  4083  4293 23                                 256 1
+HADDO       WA LENT          N A  4093  4303 21                                 255 1
+S 30        WA STEVENSON     N D  4103  5113 28                                 135 6
+SNOOK       CO TRIEBEL       S P  4113  5233 42   4   3   12000   1     7000    279 1
+GROUPER     MP HOTTEL        N B  4123  5293 47                                 214 5
+SEAL        HB DODGE         S P  4143  6033 50   2   1   10200                 183 6
+CUDGEON     WS POST JR       S F  4153  5253 41   7   3   19600   1     9000    211 8
+POGY        GH WALES         S P  4153  6053 51   7   2    9100   3    11300    266 1
+SAWFISH     ET SANDS         S P  4153  6063 53   2               1     8600    276 2
+NARWHAL     FD LATTA         S D  4163  5253 38                                 167 4
+SKIPJACK    HF STONER        N P  4183  6063 45   1                             184 6
+SCAMP       WG EBERT         S B  4193  6043 46   1   1   15600                 277 2
+NAUTILUS    WH BROCKMAN JR   S D  4203  5163 36                                 168 5
+STEELHEAD   DL WHELCHEL      N P  4213  6093 49                                 280 1
+GAR         PD QUIRK         S F  4233  5273 34   5   5   16500                 206 7
+PLUNGER     RH BASS          S P  4233  5223 29   5   3   24100   2    14800    179 6
+GRAYBACK    EC STEPHAN       S B  4253  5303 36   6               6    28600    208 7
+S 33        CB STEVENS JR    N D  4253  5233 28                                 138 6
+WAHOO       DW MORTON        S P  4253  5213 26   8   3   24700   2    24900    238 4
+S 34        RA KEATING JR    S D  4273  6103 28   1   1    3000                 139 6
+SUNFISH     RW PETERSON      N P  4283  6243 57                                 281 3
+SALMON      NJ NICHOLAS      S P  4293  6193 51   2               2    13900    182 6
+TRIGGER     RS BENSON        S P  4303  6223 53   5   1    8200   2    35000    237 5
+TINOSA      LR DASPIT        S P  5033  6193 47   4               3    31600    283 1
+HERRING     RW JOHNSON       N A  5043  6093 35                                 233 4
+S 32        FJ HARLFINGER II N D  5043  5233 19                                 137 8
+SHAD        RF PRYCE         N A  5043  6  3 43                                 235 4
+WHALE       AC BURROWS       S P  5053  6213 47   4   2   13000   2    23200    239 4
+SAURY       AH DROPP         S P  5063  6083 38   3   3   24900                 189 7
+TAMBOR      R  KEFAUVER      S F  5073  6273 50   7   3   17000                 198 7
+SEADRAGON   RL RUTTER        N P  5093  6213 43   1               1     6900    194 6
+POLLACK     BE LEWELLEN      S P  5103  6253 46   2   2    9300                 180 6
+TAUTOG      WB SIEGLAFF      S T  5113  7043 53   8   2   14300   1     1000    199 7
+FINBACK     JA TYREE JR      S P  5123  6263 44   8   4   23200   3    20500    230 5

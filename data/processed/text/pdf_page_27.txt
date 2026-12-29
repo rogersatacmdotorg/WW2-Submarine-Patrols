@@ -1,0 +1,43 @@
+ROCK        JJ FLACHSENHAR   N P  4044  5294 55                                 274 2
+COD         JC DEMPSEY       S F  4064  6014 56   4   2   10100   2    11400    224 3
+GUAVINA     C  TIEDEMAN      S F  4064  5274 52   4   3   19500                 362 1
+JACK        TM DYKERS        S F  4064  5104 35   6         100   5    20000    259 4
+POGY        RM METCALF       S P  4074  5294 52   4   3   12900                 266 6
+SARGO       PW GARNETT       S P  4074  5264 49   3   1    5000                 18811
+SAWFISH     AB BANISTER      S P  4084  5284 49   1   1    5100                 276 6
+STURGEON    CL MURPHY JR     S P  4084  5264 50   3   3   15400               3 18710
+DRUM        DF WILLIAMSON    N P  4094  5314 50                                 228 9
+TAMBOR      R  KEFAUVER      S P  4094  6034 54   2   1    6700   1     6000    19810
+ROBALO      MM KIMMEL        S F  4104  5294 51   4   1    7500                 273 2
+SKATE       WP GRUNER JR     S P  4114  5314 50   1         100   1     8600    305 4
+BONEFISH    TW HOGAN JR      S F  4134  5304 48   7   4   27400   1      500    223 4
+BURRFISH    WB PERKINS       S P  4144  6044 52   1   1    5000                 312 2
+GURNARD     CH ANDREWS       S F  4164  6114 56   7   4   26900   2    36700    254 5
+TAUTOG      TS BASKETT       S P  4174  5214 35   5   4   20500                 19911
+BILLFISH    VC TURNER        S F  4184  6134 57   3   1    8500   1     8600    286 4
+SANDLANCE   ME GARRISON      S P  4204  6054 35   6   4   22300   1     6500    381 2
+CABILAN     KR WHELAND       N P  4214  6064 46                                 252 1
+ASPRO       WA STEVENSON     S P  4224  6164 54   2   2   11500                 309 3
+PERMIT      DA SCHERER       S P  4234  6064 42   3   1    2200   1     2300    17812
+RAY         BJ HARRAL        S F  4234  6144 53   6   6   42500                 271 4
+TUNA        JT HARDIN        N P  4244  6204 56             100                 20310
+BALAO       MF RAMIREZ DE ARSS P  4254  6114 48   1               1     5000    285 5
+BOWFIN      J  CORBUS        S P  4254  6214 58   1   1    6500                 287 5
+LAPON       LT STONE         S F  4254  6064 42   3   2   15000   1     7500    260 4
+SILVERSIDES JS COYE JR       S P  4264  6114 47  11   5   23600   3    18000    23610
+PETO        P  VANLEUNEN JR  N P  4284  6194 52                                 265 6
+PERCH 2     BC HILLS         S P  4294  6034 35   1               1     5000    313 1
+TUNNY       JA SCOTT         S P  4294  7034 66   2   1    5200                 282 6
+GATO        RM FARRELL       N P  4304  6214 48                                 212 9
+MUSKALLUNGE MP RUSSILLO      N P  4304  7014 65                                 262 3
+PUFFER      FG SELBY         S F  4304  6214 52   5   3   24300   2    34200    268 4
+RASHER      WR LAUGHON       S F  4304  6234 55   9   4   24400   5    20900    269 4
+KINGFISH    HL JUKES         N P  5014  6194 50                                 234 8
+ANGLER      RI OLSEN         S F  5034  5294 27   1   1    5700                 240 3
+GUNNEL      JS MCCAIN JR     N F  5034  7044 63                                 253 5
+PICUDA      A  RABORN        S P  5044  6274 54   5   3   13000   1    10000    382 2
+FLYINGFISH  RD RISSER        S P  5054  7054 61   3   1    4000   1     4000    22910
+CABRILLA    WC THOMPSON      S F  5064  6094 34   3   1    8500   1     5500    288 4
+PLUNGER     EJ FAHY          N P  5064  6304 56                                 17911
+POLLACK     BE LEWELLEN      S P  5064  6074 32   5   1    1500   1     4000    18010
+POMPON      SH GIMBER        S P  5064  6254 50   2   1    2300                 267 5

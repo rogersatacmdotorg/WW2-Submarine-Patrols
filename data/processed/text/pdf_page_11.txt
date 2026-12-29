@@ -1,0 +1,43 @@
+S 37        TS BASKETT       S B  8172  9132 27   2               1     1500    142 6
+S 42        HK NAUMAN        N B  8212  9192 29   1                             153 3
+S 32        MG SCHMIDT       N D  8222  9232 32                                 137 4
+WAHOO       MG KENNEDY       S P  8232 10162 55   2   1    6500                 238 1
+S 33        WP SCHOENI       N D  8242  9262 33                                 138 3
+S 23        HE DURYEA        N D  8262  9182 23                                 128 4
+S 31        RF SELLARS       N D  8262  9282 33                                 136 4
+S 45        IC EDDY          N B  8262  9232 28                                 156 2
+SEADRAGON   WE FERRALL       S F  8262 10202 55   5   2   12500                 194 4
+SARGO       RV GREGORY       S F  8272 10252 59   2   1    7000                 188 5
+TROUT       LP RAMAGE        S P  8272 10132 47   3   1    8200   1    17200    202 5
+ALBACORE    RC LAKE          S P  8282 10202 53   7               3    18000    218 1
+GROUPER     RR MCGREGOR      S P  8282 10202 53   5   2   12000   1     4000    214 2
+S 40        FM GAMBACORTA    N B  8282  9252 28                                 145 6
+BARRACUDA   MJ HAMILTON      N A  8  2  9  2 19                                 163 6
+BONITA 2    CF BRINDUPKE     N A  8  2  9  2 20                                 165 7
+S 11        WB PERKINS       N A  8  2  9  2 17                                 116 6
+S 13        KR WHELAND       N A  8  2  9  2 17                                 118 4
+SCULPIN     LH CHAPPELL      S B  9022 10262 54   5   3   24100   1     4000    191 5
+AMBERJACK   JA BOLE JR       S B  9032 10302 57   7   3   28600   2    14000    219 1
+STURGEON    HA PIECZENTKOWSK S B  9042 10252 51   3   2   17000                 187 5
+SPEARFISH   JC DEMPSEY       S F  9082 11112 64   3   1    3000   1     7000    190 5
+KINGFISH    VL LOWRANCE      S P  9092 11032 55   5   2   12000   2    10300    234 1
+S 43        FE BROWN         N B  9092 10142 35                                 154 3
+NAUTILUS    WH BROCKMAN JR   S P  9102 11052 56   7   2   10100   2     9700    168 3
+S 46        ER CRAWFORD      N B  9102 10112 31                                 157 3
+S 28        JD CROWLEY       N D  9102 10042 24                                 133 3
+SAILFISH    JR MOORE         N B  9122 11012 49   1                             192 6
+THRESHER    WJ MILLICAN      S F  9122 11122 61   4   1    3000   2    11000    200 5
+S 34        RA KEATING JR    N D  9142 10112 25                                 139 3
+S 44        RT WHITAKER      S B  9162 10142 28   1   1    1500                 155 4
+GAR         D  MCGREGOR      S F  9172 11072 51                                 206 4
+S 38        HG MUNSON        N B  9212 10202 30   1                             143 8
+S 41        IS HARTMAN       N B  9212 10142 42   4                             146 5
+GREENLING   HC BRUTON        S P  9222 11012 41   6   4   32100   1    22000    213 3
+CACHALOT    HC STEVENSON     N P  9232 11082 46   2                             170 3
+DRUM        RH RICE          S P  9232 11082 46   9   3   19500   1     6700    228 3
+FINBACK     JL HULL          S P  9232 11202 58   8   2   14100   2    13800    230 2
+TRIGGER     RS BENSON        S P  9232 11082 46   6   1    5000   3    24100    237 2
+S 30        FW LAING         N D  9242 10142 20                                 135 5
+GRAMPUS 1   JR CRAIG         S B  9252 11232 85   6   1    1400   1     1500    207 4
+SEARAVEN    H  CASSEDY       S F  9272 11242 58   6   2   21900   1     6900    196 5
+SKIPJACK    JW COE           S P  9282 11262 60   5   1    7000                 184 5

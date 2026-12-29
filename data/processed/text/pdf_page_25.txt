@@ -1,0 +1,41 @@
+NAUTILUS    WD IRVIN         S P  1244  3184 57   4   1    6100   2    14900    168 8
+PETO        P  VANLEUNEN JR  S B  1254  3294 57   2   1    4400                 265 5
+HOE         VB MCCREA        S F  1264  3024 38   6   4   29500   1    10100    258 3
+SARGO       PW GARNETT       S P  1264  3184 46   4   1    7000   2    21000    18810
+GRAYBACK    JA MOORE           P  1284  * *       4   4   20800                 20810
+BURRFISH    WB PERKINS       N P  2024  3214 50   4                             312 1
+GATO        RJ FOLEY         S B  2024  4014 60   5   3   17300   1     4500    212 8
+ASPRO       WA STEVENSON     S P  2034  3264 54   2   1    2200   1    11600    309 2
+GUNNEL      JS MCCAIN JR     N F  2034  4064 60                                 253 4
+PUFFER      FG SELBY         S F  2044  4044 61   2   1   15100                 268 3
+SKATE       WP GRUNER JR     S P  2054  3154 42   6   1    7000                 305 3
+BALAO       CC COLE          S B  2064  3164 43   6   4   20300                 285 4
+RAY         BJ HARRAL        S F  2064  3274 50   2               2    10500    271 3
+ROCK        JJ FLACHSENHAR   N P  2064  3134 35   1                             274 1
+SANDLANCE   ME GARRISON      S P  2064  3284 44   8   5   28300   1     6000    381 1
+TROUT       AH CLARK           P  2084  * *       2   1    9200   1     8000    20211
+CERO        EF DISSETTE      S B  2094  2184 23   3   1    6100   1     8600    225 3
+BLUEFISH    CM HENDERSON     S F  2134  4124 58   5   1    7500                 222 4
+LAPON       LT STONE         S F  2134  4014 47   5   4   32700   1     7000    260 3
+HERRING     D  ZABRISKIE JR  N P  2144  4074 54   3               1     1400    233 7
+ANGLER      RI OLSEN         N F  2154  4094 53   1                             240 2
+SILVERSIDES JS COYE JR       S P  2154  4074 52   2   2    7500                 236 9
+NARWHAL     FD LATTA         S F  2164  3194 33   1               1     3600    16710
+CABRILLA    WC THOMPSON      N F  2174  4104 56   1                             288 3
+PICUDA      A  RABORN        S P  2174  4034 49   5   3   24400   1     7500    382 1
+RATON       JW DAVIS         N F  2184  4144 45                                 270 3
+KINGFISH    HL JUKES         N P  2194  4074 49                                 234 7
+RASHER      WR LAUGHON       S F  2194  4044 45  10   5   28600   1     7100    269 3
+GROWLER     AF SCHADE        N P  2214  4174 55   1         300   1     3000    215 8
+BATFISH     WR MERRILL       N P  2224  4114 53                                 310 2
+FLYINGFISH  RD RISSER        S P  2224  4114 49   5   3   10500   1     7500    229 9
+POMPON      SH GIMBER        N F  2224  4104 50   2                             267 4
+TAUTOG      WB SIEGLAFF      S P  2244  3224 28   7   5   17700   2     8000    19910
+MINGO       JJ STALEY JR     N F  2264  5094 73   3                             261 3
+TUNNY       JA SCOTT         S P  2274  4114 44   5   1    2100   4    61200    282 5
+BOWFIN      WT GRIFFITH      S F  2284  4014 33   7   3   21000   2    11500    287 4
+POLLACK     BE LEWELLEN      S P  2284  4104 43   6   4   21400   2    11000    180 9
+HADDO       CW NIMITZ JR     S F  2294  4224 54   7               3    11000    255 5
+BLACKFISH   RF SELLARS       S B  3014  5194 80   2               1     3500    221 8
+GROUPER     FH WAHLIG        N P  3014  4284 59                                 214 8
+BARB        JR WATERMAN      S P  3024  4244 55   1   1    2200                 220 7

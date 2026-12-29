@@ -1,0 +1,41 @@
+S 17        BJ HARRAL        N A     2  6  2 20                                 122 4
+S 13        DL WHELCHEL      N A  6  2  6  2  5                                 118 2
+S 17        BJ HARRAL        N A  6  2  6  2 11                                 122 5
+S 17        BJ HARRAL        N A  6  2     2  5                                 122 6
+S 40        N  LUCKER JR     N B  6032  7302 27   1               1     5000    145 5
+FLYINGFISH  GR DONAHO        S P  6042  7252 51   3               2     6200    229 1
+GROUPER     CE DUKE          S P  6042  7302 56   5               2    28600    214 1
+S 47        JW DAVIS         N B  6052  7012 25                                 158 2
+STURGEON    WL WRIGHT        S F  6052  7222 47   3   1   10000   1     7000    187 4
+S 44        JR MOORE         S B  6072  7052 28   1   1    1100                 155 2
+SARGO       RV GREGORY       N F  6082  8032 56   1                             188 4
+CACHALOT    GA LEWIS         N P  6092  7262 47   1               1     9200    170 2
+PLUNGER     DC WHITE         S P  6092  7152 36   9   2   19000   2    10000    179 2
+SEADRAGON   WE FERRALL       S F  6112  8022 52   6   3   18100                 194 3
+SAILFISH    RG VOGE          S F  6132  8012 49   1   1    7000                 192 5
+GROWLER     HW GILMORE       S P  6202  7172 27   3   2    3400   1     1700    215 1
+S 37        JR REYNOLDS      N F  6222  7212 29   1               1    10000    142 5
+S 38        HG MUNSON        N B  6242  7072 13   1                             143 6
+FINBACK     JL HULL          S P  6252  8122 48   2               1     1500    230 1
+TRITON      CC KIRKPATRICK   S P  6252  8242 60   2   2    3100                 201 4
+SPEARFISH   JC DEMPSEY       S F  6262  8172 52   3   1   12000                 190 4
+THRESHER    WL ANDERSON      S P  6262  8152 50   4   1    6000   1     5000    200 4
+TRIGGER     JH LEWIS         N P  6282  8182 51                                 237 1
+SEARAVEN    JH LEWIS         N P  6262  8062 40                                 196 4
+GRUNION     ML ABELE           D  6302  * *                 600                 216 1
+BARRACUDA   MJ HAMILTON      N A     2  7  2 25                                 163 5
+BASS        AH DROPP         N A     2  7  2 26                                 164 3
+BONITA 2    SG NICHOLS       N A     2  7  2 25                                 165 6
+S 14        CE TRIEBEL       N A     2  7  2 17                                 119 3
+S 15        CO TRIEBEL       N A     2  7  2  6                                 120 3
+S 16        OE HAGBERG       N A     2  7  2  5                                 121 6
+S 17        BJ HARRAL        N A  7  2  7  2  5                                 122 7
+GATO        WG MYERS         S P  7022  8202 50   1   1    9300                 212 2
+S 42        OG KIRK          S B  7022  7162 25                                 153 2
+GAR         D  MCGREGOR      N P  7032  8212 50                                 206 3
+S 31        TF WILLIAMSON    N D  7072  8102 34                                 136 3
+S 32        MG SCHMIDT       N D  7072  8102 34                                 137 3
+S 33        WP SCHOENI       N D  7072  8122 36                                 138 2
+GRAMPUS 1   ES HUTCHINSON    N P  7082  8302 54   2                             207 3
+NARWHAL     CW WILKINS       S F  7082  8262 49   8   4   14500   1     4000    167 3
+S 43        ER HANNON        N B  7082  8072 31                                 154 2

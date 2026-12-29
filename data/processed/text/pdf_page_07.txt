@@ -1,0 +1,41 @@
+S 16        OE HAGBERG       N A     2     2                                    121 3
+S 21        JA BOLE JR       N A     2  3  2 19                                 126 3
+S 22                         N A     2  3  2 20                                 127 3
+S 24        J  CORBUS        N A     2  3  2 20                                 129 3
+S 29        ET SANDS         N A     2  3  2 19                                 134 3
+SNAPPER     HL STONE         S F  3062  4252 50   1   1    3000                 185 2
+SCULPIN     LH CHAPPELL      S F  3132  4272 45   3               1     5000    191 3
+S 18        JH NEWSOME       N D  3152  3272 12                                 123 3
+STURGEON    WL WRIGHT        S F  3152  5072 53   4   2    6500   1     5000    187 3
+TAMBOR      JW MURPHY JR     S P  3152  5122 58   9   1    7000                 198 2
+SARGO       RV GREGORY       N F  3162  5072 52   2                             188 3
+STINGRAY    RJ MOORE         N F  3162  5022 48   2                             186 3
+SEADRAGON   WE FERRALL       N F  3182  4262 39   1                             194 2
+THRESHER    WL ANDERSON      S P  3232  4292 37   3   1    5000                 200 3
+TROUT       FW FENNO JR      S P  3242  5172 54  12   5   31000   1    15000    202 3
+GRAYLING    E  OLSEN         S P  3262  5162 51   1   1    6000          200    209 2
+SPEARFISH   JC DEMPSEY       S F  3272  5202 54   3   2   10000                 190 3
+TARPON      L  WALLACE       N F  3302  5172 52                                 175 3
+BARRACUDA                    N A     2  4  2 20                                 163 4
+BASS        G  CAMPBELL      N A     2  4  2 20                                 164 1
+BASS        G  CAMPBELL      N A     2     2                                    164 2
+S 24        J  CORBUS        N A     2  4  2 21                                 129 4
+R 1         JD GRANT         N A  4  2  4  2 12   1               1      700     78 2
+SWORDFISH   CC SMITH         N F  4012  5012 31                                 193 3
+SEARAVEN    CC KIRKPATRICK   N F  4022  4252 23                                 196 3
+GRENADIER   WA LENT          S P  4122  6072 59   2   2   24400                 210 2
+S 34        TL WOGAN         N D  4122  5102 28   2                             139 1
+S 35        JE STEVENS       N D  4122  5102 19                                 140 1
+TRITON      CC KIRKPATRICK   S P  4132  6042 52   8   5   24200                 201 3
+SKIPJACK    JW COE           S F  4142  6032 50   8   4   28300                 184 3
+TUNA        JL DETAR         S P  4142  6142 60   6   1    8000                 203 2
+PICKEREL    BE BACON JR      N F  4152  6062 52   5                             177 4
+DRUM        RH RICE          S P  4172  6122 56   6   4   24000                 228 1
+GAR         D  MCGREGOR      S P  4192  6082 50   2   1    4000   1     2000    206 2
+PIKE        WA NEW           N F  4192  5242 35                                 173 4
+GATO        WG MYERS         N P  4202  6102 51   2                             212 1
+GREENLING   HC BRUTON        S P  4202  6162 57   2   1    5800                 213 1
+POMPANO     LS PARKS         S P  4202  6182 58   2   2   16400                 181 2
+CUTTLEFISH  MP HOTTEL        N P  4212  6152 56   2                             171 2
+S 47        JW DAVIS         N B  4222  5212 30   1                             158 1
+SAILFISH    RG VOGE          N F  4222  5202 28                                 192 4

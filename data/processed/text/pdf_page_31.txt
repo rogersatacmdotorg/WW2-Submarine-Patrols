@@ -1,0 +1,43 @@
+TUNNY       GE PIERCE        N P 08044 09174 44                                 282 7
+HAKE        FE HAYLER        S F 08054 09244 50   2   1    1500                 256 6
+HARDER      SD DEALEY          F 08054 *****      3 1.5    3200                 257 6
+S 42        PE GLENN         N F 08054 09034 29                                 153 6
+JACK        AE KRAPF         S F 08064 09244 48   2   2    8200                 259 6
+PIPEFISH    WN DERAGON       S P 08064 09274 52   5   1    4000   2     4700    388 2
+REDFIN      MH AUSTIN        S F 08064 10044 57   3   1    5100   1     5200    272 4
+ARCHERFISH  WH WRIGHT        N P 08074 09294 53                          300    311 4
+BASHAW      RE NICHOLS       S B 08074 10044 55   1   1    7700                 241 3
+ALBACORE    JW BLANCHARD     S P 08084 09254 49   7   3   11000                 21810
+HADDO       CW NIMITZ JR     S F 08084 10034 52  10 5.5   17100   1     1300    255 7
+SEAL        JH TURNER        S P 08084 09184 41   7   3    7700   3    20800    18311
+BARBERO     IS HARTMAN       N P 08094 10044 55                                 317 1
+GROWLER     TB OAKLEY JR     S P 08114 09264 45   7   5   22800   2    15000    21510
+NARWHAL     JC TITUS         S B 08124 09084 27                                 16713
+SHAD        LV JULIHN        S P 08124 10014 50   7   3    6900   1     4000    235 7
+GAR         M  FERRARA       N P 08144 10094 54                                 20613
+GROUPER     FH WAHLIG        S P 08144 10144 62                               7 21410
+SEARAVEN    MH DRY           S P 08154 10064 52   4   1    5100   2     1500    19612
+FINBACK     RR WILLIAMS      S P 08164 10044 50   3   2    1900               5 23010
+GUAVINA     C  TIEDEMAN      S B 08164 09294 44   3   3    3000                 362 3
+PAMPANITO   PE SUMMERS       S P 08174 09284 42   5   3   23600   1     4000    383 3
+PLAICE      CB STEVENS JR    S P 08174 10124 56   4   2   10600   2    36400    390 2
+SCABBARDFISHFA GUNN          S P 08174 10124 56   4               1     5200    397 1
+SEALION 2   ET REICH         S P 08174 09304 44   8   6   51700                 315 3
+SUNFISH     EE SHELBY        S P 08204 09264 38   7   4   33500   1     7500    281 8
+SEAHORSE    CW WILKINS       S P 08214 11014 71   1   1    1700                 304 6
+SEGUNDO     JD FULP JR       N P 08214 10204 60                                 398 1
+WHALE       JB GRADY         S P 08214 10304 68   1   1   10000                 239 9
+PADDLE      BH NOWELL        S F 08224 09254 34   2   1    5000   1     4000    263 5
+RAYA        AH HOLTZ         S F 08234 10224 57   1   1    7500                 318 1
+BECUNA      HD STURR         S F 08234 10204 56   8   2   10000   3    16500    319 1
+GUARDFISH   NG WARD          S P 08234 10244 62   3   1    3100   1     1600    217 9
+HAWKBILL    FW SCANLAND JR   S F 08234 10184 53   4   2   11500   2    11500    366 1
+THRESHER    JR MIDDLETON     S P 08234 10184 50   6   3   20600   1     5600    20014
+RAZORBACK   RS BENSON        N P 08254 10184 55                                 394 1
+BANG        AR GALLAHER      S P 08274 09294 32   7   5   31400   2     9800    385 3
+MINGO       JR MADISON       S F 08274 10134 46   1         900                 261 5
+CAVALLA     HJ KOSSLER       N P 08304 10214 52   2                             244 2
+FLASHER     RT WHITAKER      S F 08304 10204 51   6   4   23000   1     4000    249 4
+PIRANHA     HE RUBLE         N P 08304 10234 56                                 389 2
+TARPON      S  FILIPPONE     N P 08314 10144 45                                 17512
+CREVALLE    FD WALKER JR     N F 09014 09224 20                                 291 5

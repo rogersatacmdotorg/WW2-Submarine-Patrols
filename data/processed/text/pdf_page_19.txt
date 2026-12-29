@@ -1,0 +1,43 @@
+PORPOISE    CL BENNETT       S P  6203  7283 36   3   2   17300   1     4000    172 6
+S 34        RA KEATING JR    N D  6213  8083 39   1                             139 7
+SCAMP       WG EBERT         S B  6223  8083 47   2   1    2300   1    10000    277 3
+LAPON       OG KIRK          N P  6243  8313 41   1         100                 260 1
+S 40        FM GAMBACORTA    N D  6243  7313 37                                 145 8
+SEAL        HB DODGE         N P  6243  7243 30   2               3    15000    183 7
+MINGO       RC LYNCH JR      S P  6253  8213 57   5                             261 1
+NARWHAL     FD LATTA         S P  6263  8073 42                                 167 5
+POGY        GH WALES         S P  6263  8163 53   4   1   15600   1     3000    266 2
+S 38        CD RHYMES JR     N P  6263  7273 30   1                             143 9
+S 41        IS HARTMAN       N D  6283  8043 36                                 146 7
+HADDOCK     RM DAVENPORT     S P  6303  8103 41   6   1   10900   4    35600    231 5
+SAWFISH     ET SANDS         S P  6303  8103 41   7   3   25600   2    16800    276 3
+STEELHEAD   DL WHELCHEL      S P  6303  8163 47   4   1    4800   1    18000    280 2
+SKIPJACK    HF STONER        N P  7033  8213 49   1               1     7100    184 7
+S 30        WA STEVENSON     S D  7053  8093 34   4               2    15000    135 8
+S 31        RF SELLARS       N B  7053  7263 21                                 136 7
+HERRING     RW JOHNSON       N A  7073  7263 19                                 233 5
+KINGFISH    VL LOWRANCE      N F  7073  9033 56   1                             234 4
+TINOSA      LR DASPIT        S P  7073  8043 27   3               1    19400    283 2
+HADDO       J  CORBUS        N A  7103  7293 19                                 255 3
+POMPON      EC HAWK          S B  7103  8223 43   2   1    6600   1     5700    267 1
+S 32        VA SISLER JR     N D  7133  8173 33                                 137 9
+SAURY       AH DROPP         N P  7133  8083 30   1               1     1500    189 8
+S 33        CB STEVENS JR    S D  7143  8093 23                                 138 8
+SHAD        EJ MACGREGOR     N A  7143  8023 19                                 235 5
+SALMON      NJ NICHOLAS      S P  7173  8253 40   4   2   11100                 182 7
+FINBACK     JA TYREE JR      S F  7183  9123 56   8   3   17100   4    14300    230 6
+SEADRAGON   RL RUTTER        S D  7183  8303 43   6               5    23000    194 7
+TULLIBEE    CF BRINDUPKE     S P  7193  9063 50   4   1    7000   1     5000    284 1
+PADDLE      RH RICE          S P  7203  9123 54   2   1    5500   1     7100    263 1
+POLLACK     BE LEWELLEN      S P  7203  9163 47   4               3    18600    180 7
+TAMBOR      R  KEFAUVER      S F  7203  9123 55   6   1    4400                 198 8
+SILVERSIDES JS COYE JR       N B  7213  9123 53   3                             236 6
+GROWLER     AF SCHADE        N B  7223  9123 53   1                             215 6
+PIKE        LD MCGREGOR JR   S P  7223  9093 50   5   1    5000   3    28500    173 8
+SCULPIN     LH CHAPPELL      S P  7223  9173 54   4   1    4500                 191 8
+WHALE       AC BURROWS       S P  7233  9073 46   4   1   10000   2    17000    239 5
+BALAO       RH CRANE         N B  7253  9133 51                                 285 1
+SAILFISH    WR LEFAVOUR      N P  7253  9203 51                                 192 9
+SUNFISH     RW PETERSON      S P  7283  9253 60   5   3   29100   2    13100    281 4
+GREENLING   JD GRANT         S B  7293  9173 51                                 213 7
+SNAPPER     NK CLEMENTSON    S P  7293  9173 54   4   2   10400                 185 7

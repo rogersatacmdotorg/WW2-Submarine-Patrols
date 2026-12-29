@@ -1,0 +1,43 @@
+BALAO       MF RAMIREZ DE ARSS P 07054 08224 48             100               3 285 6
+BLUEGILL    EL BARR JR       S F 07064 08244 49   5   3    8600                 242 2
+GURNARD     CH ANDREWS       S F 07084 09054 59   4               1     4000    254 6
+ASPRO       WA STEVENSON     S F 07094 08184 41   8   4   19500   2     6000    309 4
+BILLFISH    VC TURNER        N P 07094 09134 65   1                             286 5
+GREENLING   JD GERWICK       N P 07094 09124 63             100                 21310
+RAY         WT KINSELLA      S F 07094 08314 52   7   4   36400   3    18400    271 5
+SAILFISH    RE WARD          S P 07094 09064 58   5   4   13200                 19211
+SHARK 2     EN BLAKELY       S P 07104 08294 50   2               1     4300  2 314 2
+BURRFISH    WB PERKINS       S P 07114 08284 46                                 312 3
+PUFFER      FG SELBY         S P 07144 08294 48   8 4.5   37700                 268 5
+BARBEL      RA KEATING JR    S P 07154 08204 36   5   4   32900   1     8500    316 1
+GATO        RM FARRELL       S P 07154 09024 49   1                           3 21210
+POLLACK     EH STEINMETZ     N P 07154 09124 60   1                             18011
+TUNA        JT HARDIN        N P 07154 09054 51                                 20311
+BOWFIN      J  CORBUS        S P 07164 09134 59   9   9   26700                 287 6
+TAMBOR      WJ GERMERSHAUSEN S P 07164 09014 47   3   1    4000   1     2000    19811
+RATON       MW SHEA          N F 07184 09104 55   3               1     9200    270 5
+CROAKER     JE LEE           S P 07194 08314 43   5   4   17600                 246 1
+POMPON      SH GIMBER        S P 07194 09034 46   4   1    4300   1     8000    267 6
+BREAM       WG CHAPPLE       N F 07214 09064 48                                 243 2
+GUITARRO    ED HASKINS       S F 07214 09084 48   8   5   11800   2    10000    363 2
+BLUEFISH    CM HENDERSON     S F 07224 09144 54   3 2.5   34500                 222 6
+FLASHER     HG MUNSON        S F 07224 09034 43   9   5   55700   4    22000    249 4
+PICUDA      GR DONAHO        S P 07234 10024 66   8   5   20000   1    10000    382 3
+PLUNGER     EJ FAHY          S P 07234 09144 51   1   1    5000                 17912
+REDFISH     LD MCGREGOR JR   S P 07234 10024 65   9   5   33500   3    24500    395 1
+SPADEFISH   CW UNDERWOOD     S P 07234 09244 59  11   6   40000   2    14500    411 1
+BARBADO     BA CLAREY        S P 07244 09144 54   5   5   46300                 387 2
+HARDHEAD    F  MCMASTER      S P 07274 09264 60   1   1    5200                 365 1
+PILOTFISH   RH CLOSE         N P 07274 09144 49   2                             386 2
+TUNNEL      GE ONEIL JR      N F 07294 09224 54   6                             253 6
+BATFISH     JK FYFE          S P 08014 09124 41   2   2    2900                 310 4
+FLOUNDER    JE STEVENS       N B 08014 10044 61   1                             251 3
+FLYINGFISH  RD RISSER        N B 08014 10224 80   1                             22911
+MUSKALLUNGE MP RUSSILLO      S F 08014 09234 54   3   1     800   2    17500    262 4
+RONQUIL     HS MONROE        S P 08014 09074 39   9   1    7100   2    10700    396 1
+SEAWOLF     AM BONTIER       S B 08014 08254 24                                 19714
+TANG        RH OKANE         S P 08014 09034 34   9   5   22500   1     4100    306 4
+FLIER       JD CROWLEY         F 08024  * *                                     250 2
+STINGRAY    SC LOOMIS JR     S B 08024 09074 35             100                 18612
+BARB        EB FLUCKEY       S P 08044 10034 59   7   4   42100   1     5000    220 9
+QUEENFISH   CE LOUGHLIN      S P 08044 10024 59   7   6   48800                 393 1

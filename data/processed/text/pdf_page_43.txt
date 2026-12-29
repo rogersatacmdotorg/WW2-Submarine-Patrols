@@ -1,0 +1,45 @@
+ATULE       JH MAURER        S P  7035  8255 51   2   1     800   1      800    403 4
+BRILL       HB DODGE         N F  7035  8095 37   2               1     1000    330 3
+BLENNY      WH HAZZARD       S F  7055  8145 40   2   1    5700   1      500    324 4
+BOARFISH    EC BLONTS        N F  7055  8105 36                                 327 4
+SANDLANCE   JG GLAES         N P  7055  8305 54                                 381 5
+SCABBARDFISHFA GUNN          N P  7055  8255 51                               7 397 5
+STERLET     HH LEWIS         S P  7055  8235 48                               2 392 5
+MACABI      AH DROPP         N P  7065  8275 42                                 375 1
+BALAO       RK WORTHINGTON   S P  7075  8255 47             100          100  4 28510
+DRAGONET    GG HINMAN        S P  7085  8275 50                               1 293 3
+GATO        R  HOLDEN        S P  7085  9125 61   1   1     800                 21213
+SPIKEFISH   RR MANAGHAN      S P  7085  8315 54   1   1    1800                 404 4
+ARCHERFISH  JF ENRIGHT       N P  7105  9125 59                                 311 7
+BUMPER      JW WILLIAMS      S F  7105  8155 34   5   2    2500                 333 2
+PERCH 2     CD MCCALL        S P  7115  8305 47                               2 313 7
+SHAD        DL MEHLHOP       N P  7115  8225 41                                 23511
+BILLFISH    LC FARLEY JR     S P  7125  8275 44   2   2    5200                 286 6
+HAWKBILL    FW SCANLAND JR   S F  7125  8195 31   2   1     700                 366 5
+JACK        AS FUHRMAN       N P  7125  8295 48                                 259 9
+SEAHORSE    HH GREER JR      N P  7125  9225 38                                 304 8
+TENCH       TS BASKETT       S P  7125  9025 49            1600          600    417 3
+BUGARA      AF SCHADE        S F  7145  8175 34   3        5300                 331 3
+CHARR       FD BOYLE         N F  7145  7265 42                                 328 3
+PETO        RH CALDWELL JR   S P  7145  8305 47             100              12 26510
+TORO        JD GRANT         S P  7145  8205 36                               6 422 2
+CHUB        CD RHYMES JR     S F  7155  8175 33   1   1    1500          100    329 3
+PIPEFISH    AL REDON         N P  7155  8285 42                                 388 6
+JALLAO      JB ICENHOWER     S P  7165  9095 51   1   1    4000                 368 4
+BLACKFIN    WL KITCH         N P  7175  9055 37                                 322 5
+TORSK       BE LEWELLEN      S P  7175  9095 50   6   4    6000                 423 2
+COBIA       FN RUSSELL       N F  7185  8225 34                                 245 6
+HARDHEAD    JL HAINES        S F  7185  8115 24   1   1    1800                 365 6
+PLAICE      RS ANDREWS       S P  7185  8245 35                               5 390 6
+PIPER       EL BEACH         S P  7195  9095 46                                 409 3
+HAKE        FE HAYLER        N P  7205  9125 49                                 256 9
+RAY         WT KINSELLA      S F  7215  8225 30            2900                 271 8
+CAIMAN      WL FEY JR        S F  7225  8195 28            1700          400    323 4
+RAZORBACK   CD BROWN         S P  7225  8315 39                                 394 5
+CATFISH     WA OVERTON       N P  7235  9055 40                                 339 1
+ENTEMEDOR   WR SMITH JR      N P  7245  8265 30                                 340 1
+LAMPREY     LB MCDONALD      N F  7265  8205 25                                 372 3
+ICEFISH     RW PETERSON      N F  7295  8225 24                                 367 5
+KRAKEN      TH HENRY         N F  7295  8215 23                                 370 4
+PARGO       DB BELL          S P  7305  9095 41   7   2    7200   2     4000    264 8
+REDFIN      CK MILLER        S P  7305  9055 34                                 272 7

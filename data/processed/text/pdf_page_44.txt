@@ -1,0 +1,20 @@
+BULLHEAD    ER HOLT JR         F  7315  * *                                     332 3
+MUSKALLUNGE WH LAWRENCE      N P  7315  9125 40                          400    262 7
+TIGRONE     VE SCHUMACHER    S P  7315  9125 41                               1 419 3
+DEVILFISH   SS MANN JR       N P  8025  8225 20                                 292 4
+TILEFISH    WF SCHLECH JR    N P  8025  9075 33                                 307 6
+CARBONERO   CL MURPHY JR     S F  8045  8195 15             600                 337 2
+CAVALLA     HJ KOSSLER       N P  8055  9125 36                                 244 6
+SEACAT      RH BOWERS        N P  8065  9075 27                                 399 4
+STICKLEBACK HK NAUMAN        N P  8065  9095 34                                 415 1
+APOGON      AC HOUSE JR      N P  8075  9025 26                                 308 8
+CAPITAINE   ES FRIEDRICK     N F  8075  8215 14                                 336 2
+PINTADO     R  BUDD          N P  8075  8265 19                                 387 6
+PUFFER      CR DWYER         N P  8075  8215 14                                 268 9
+CUTLASS     HL JUKES         N P  8095  8315 22                                 478 1
+PILOTFISH   AG SCHNABLE      N P  8095  9125 32                                 386 6
+SEADEVIL    CF MCGIVERN      N P  8095  9035 25                                 400 5
+HADDO       FC LYNCH         N P  8105  9125 31                                 25510
+SEGUNDO     SL JOHNSON       S P  8105  9125 30                                 398 5
+RUNNER 2    RH BASS          N P  8125  9125 29                                 476 2
+LOGGERHEAD  RM METCALF       N F  8135  8225  9                                 374 2

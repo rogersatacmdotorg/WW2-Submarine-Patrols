@@ -1,0 +1,24 @@
+MACKEREL    JF DAVIDSON      N A                                                204 1
+MARLIN      PH GROULEFF      N A                                                205 1
+S 12        JE LEE           N A                                                117 1
+S 12        JE LEE           N A                                                117 2
+S 15        CO TRIEBEL       N A                                                120 1
+S 16        OE HAGBERG       N A                                                121 1
+S 17        TB KLAKRING      N A                                                122 1
+S 11        WB PERKINS       N A       12  1 20                                 116 1
+TROUT       FW FENNO JR      N P     1 12  1                                    202 1
+TAMBOR      JW MURPHY JR     N P 11191 12231 35                                 198 1
+TRITON      WA LENT          N P 11191 12311 42   1                             201 1
+ARGONAUT 1  SG BARCHETT      N P 11281  1222 59                                 166 1
+THRESHER    WL ANDERSON      N P 12  1 12  1                                    200 1
+S 36        JR MCKNIGHT JR   N F 12021 12201 18                                 141 1
+PICKEREL    BE BACON JR      N F 12081 12291 21   3                             177 1
+PIKE        WA NEW           N F 12081 12291 21   1                             173 1
+S 37        JC DEMPSEY       N F 12081 12181 10                                 142 1
+S 38        WG CHAPPLE       S F 12081 12271 18   4   2   10000                 143 1
+SAILFISH    MC MUMMA JR      S F 12081 12171  9   1   1    1500                 192 1
+SARGO       TD JACOBS        N F 12081  1252 48   8                             188 1
+SAURY       JL BURNSIDE JR   N F 12081  1302 53   1                             189 1
+SCULPIN     LH CHAPPELL      S F 12081  1222 45   1   1    5000                 191 1
+SEAWOLF     FB WARDER        N F 12081 12261 18   1                             197 1
+SPEARFISH   RF PRYCE         N F 12081  1292 51   2                             190 1

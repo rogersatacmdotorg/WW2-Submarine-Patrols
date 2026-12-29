@@ -1,0 +1,37 @@
+BLACKFISH   JF DAVIDSON      S B 12253  2134 50   5   1    6000   3    10800    221 7
+STEELHEAD   DL WHELCHEL      S P 12253  2234 61   2   1    9000                 280 4
+ALBACORE    JW BLANCHARD     S B 12263  2214 59   2   2    6800                 218 8
+GUARDFISH   NG WARD          S B 12273  2194 54   2   2   11900                 217 7
+HAKE        JC BROACH        S T 12273  2204 55   8   3   16500   3    18000    256 4
+SWORDFISH   KG HENSEL        S P 12293  2074 40   4   2   15200   1     7500    19310
+CREVALLE    HG MUNSON        S F 12303  3084 60   8   3   19900   4    20000    291 2
+THRESHER    DC MACMILLAN     S P 12303  2184 54   5   4   26300   1     9900    20011
+S 45        RH CALDWELL JR   N D 12313  2144 28                                 156 4
+TRIGGER     RE DORNIN        S P  1014  2214 55   3   2   11800                 237 8
+PERMIT      CL BENNETT       S P  1034  3184 74   2               1     8500    17811
+SCORPION    MG SCHMIDT         P  1034  * *                                     278 4
+REDFIN      RD KING          S F  1044  2174 45   2   1    1700                 272 1
+TAMBOR      R  KEFAUVER      S P  1054  3054 60   4   4   30100                 198 9
+FLASHER     RT WHITAKER      S P  1064  2294 53   4   4   26500                 249 1
+SEAHORSE    SD CUTTER        S P  1064  2164 41   5   5   30900                 304 3
+SNOOK       CO TRIEBEL       S P  1064  3054 60   9   5   26800   1     6200    279 5
+DACE        BD CLAGGETT      N B  1074  2254 48   1               1    10000    247 2
+BOWFIN      WT GRIFFITH      S F  1084  2054 28   5   3   12600   2    18200    287 3
+ROBALO      SH AMBRUSTER     N P  1084  3064 57   1               1     6200    273 1
+ANGLER      RI OLSEN         S P  1104  2044 25   4   1    8700   2     9000    240 1
+SKIPJACK    GG MOLUMPHY      S P  1104  3074 57   3   2    8400   1     5900    184 9
+TINOSA      DF WEISS         S F  1104  3034 55   7   3   16900   2     9100    283 5
+COD         JC DEMPSEY       S F  1114  3134 62   5   2    9900                 224 2
+BONEFISH    TW HOGAN JR      S F  1124  3134 60   3   2   21300   1    19400    223 3
+PLUNGER     RH BASS          S P  1134  3044 55   5   4   22500                 17910
+APOGON      WP SCHOENI       S P  1154  3074 55   2   2   24000                 308 2
+POGY        RM METCALF       S P  1154  3074 54  10   4   22400   3    20200    266 5
+SUNFISH     EE SHELBY        S P  1154  3074 53   2   2   30400                 281 6
+GUDGEON     WS POST JR       S F  1164  3044 49   4   1   10100          100    21111
+JACK        TM DYKERS        S F  1164  3134 51   7   7   53500                 259 3
+SEAL        HB DODGE         N P  1174  3064 50                                 18310
+SEARAVEN    MH DRY           N P  1174  3044 47                               3 19610
+SPEARFISH   JW WILLIAMS      S P  1174  2284 43   7   4   21800   3    18100    19010
+NARWHAL     FD LATTA         S F  1184  2164 29                                 167 9
+BILLFISH    VC TURNER        N F  1194  3234 66   2   1    1000   1      900    286 3
+TANG        RH OKANE         S P  1224  3064 41   6   5   42000                 306 1

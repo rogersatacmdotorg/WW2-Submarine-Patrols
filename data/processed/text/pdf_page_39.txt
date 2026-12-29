@@ -1,0 +1,43 @@
+PERCH 2     BC HILLS         S F  3125  3305 19             300                 313 5
+POGY        JM BOWERS        N P  3125  5155 61   2                          10 266 9
+CREVALLE    EH STEINMETZ     S P  3135  5035 46   1   1    1300          200    291 6
+THREADFIN   JJ FOOTE         S F  3145  5045 51   1               1      900  1 410 2
+FLOUNDER    JE STEVENS       N F  3155  4225 38                                 251 6
+KRAKEN      TH HENRY         N F  3155  4265 43                                 370 2
+PICUDA      ET SHEPARD       N P  3155  5205 63   3               1      800    382 6
+SPADEFISH   WJ GERMERSHAUSEN S P  3155  4215 35   2   1    7000   1     6800    411 4
+DEVILFISH   SS MANN JR       N P  3165  4065 21                                 292 2
+SNOOK       JF WALLING         P  3165   * *                                    279 9
+PARCHE      WW MCCRORY       S P  3195  4305 42   8   3    5200   2     6800    384 5
+TRUTTA      AC SMITH         S P  3195  5045 42   1         400          400    421 1
+CABRILLA    HC LAUERMAN      N P  3205  5075 48   3               1     2900    288 7
+CABILAN     WB PARHAM        S P  3205  5235 60   4   3    6800   1     5200    252 5
+HARDHEAD    FA GREENUP       S F  3205  5155 56   2   1   10300                 365 4
+BLACKFISH   RF SELLARS       N P  3215  5105 50                                 22111
+BULLHEAD    WT GRIFFITH      S P  3215  4285 37                               3 332 1
+GUAVINA     RH LOCKWOOD      S F  3215  5085 48                               5 362 6
+BESUGO      HE MILLER        S F  3245  5205 54   5   3    2700                 321 4
+COD         JA ADKINS        S F  3245  5295 65   5   3    5000                 224 6
+BANG        OH BAGBY         S P  3255  5185 55                               1 385 6
+BURRFISH    MH LYTLE         N P  3255  5135 49                                 312 6
+BASHAW      HS SIMPSON       N F  3275  4295 33                                 241 6
+CHARR       FD BOYLE         S F  3285  5215 51   4   2    5700               1 328 2
+POMPON      JA BOGLEY        N P  3305  5245 52                                 267 8
+CERO        R  BERTHRONG     S P  3315  5275 56   6   4    9800          200    225 7
+SUNFISH     JW REED          S P  3315  4285 29   6   4   13200   1     8000    28111
+ATULE       JH MAURER        S P  4025  5305 59             100                 403 3
+LIONFISH    ED SPRUANCE      N P  4025  5225 51                                 298 1
+SENNET      GE PORTER        S P  4035  5165 43   5   3    8700                 408 3
+BONEFISH    LL EDGE          S P  4065  5075 31   1                             223 7
+RATON       MW SHEA          S F  4065  5255 47   6   3   14500                 270 7
+GUITARRO    TB DABNEY        N F  4095  6085 61                                 363 5
+LIZARDFISH  OM BUTLER        N F  4095  6025 52                                 373 1
+SANDLANCE   ME GARRISON      S P  4105  6065 54   1   1    2000                 381 4
+GATO        R  HOLDEN        S P  4125  6025 52                              10 21212
+LAGARTO     FD LATTA           F  4125   * *                                    371 2
+BLOWER      JH CAMPBELL      N F  4145  5245 40                                 325 2
+SCABBARDFISHFA GUNN          S P  4145  6115 53   1                           5 397 4
+BECUNA      HD STURR         N F  4155  5245 39                                 319 4
+PERCH 2     CD MCCALL        N F  4155  6055 53   1                             313 6
+TORSK       BE LEWELLEN      N P  4155  6165 63   1                             423 1
+BLENNY      WH HAZZARD       S F  4165  6095 55   2   1     800                 324 3

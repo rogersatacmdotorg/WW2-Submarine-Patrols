@@ -1,0 +1,43 @@
+NARWHAL     JC TITUS         S F 06104 07074 27   1               1     7500    16712
+STURGEON    CL MURPHY JR     S P 06104 08054 55   2   2   18600                 18711
+NAUTILUS    GA SHARP         S F 06124 06254 15             100                 16810
+DACE        BD CLAGGETT      S B 06134 08124 60   4   2    3200   1    10000    247 4
+PARGO       IC EDDY          S F 06134 08094 57   3   1    6600   2     8000    264 4
+GUARDFISH   NG WARD          S P 06144 07314 46   9   8   58200   1     4000    217 8
+PIRANHA     HE RUBLE         S P 06144 08074 52   4   2   17400                 389 1
+THRESHER    DC MACMILLAN     S P 06144 07294 44   6   6   35100                 20013
+PARCHE      LP RAMAGE        S P 06174 08164 59   5   4   34300   1     4000    384 3
+S 47        LV YOUNG         S B 06174 07164 29                                 158 7
+STEELHEAD   DL WHELCHEL      S P 06174 08164 60   5   2   14000   2    17500    280 6
+APOGON      WP SCHOENI       S P 06194 07264 37   4               2    11500    308 4
+FLASHER     RT WHITAKER      S F 06194 08074 49   7   6   47900                 249 3
+MINGO       JJ STALEY JR     S F 06194 07304 46   1   1    1700                 261 4
+TARPON      S  FILIPPONE     S P 06194 08074 41   1         100          900    17511
+GUAVINA     C  TIEDEMAN      S P 06204 07314 42   1   1    5800              12 362 2
+CREVALLE    FD WALKER JR     S F 06214 08094 50   5   4   28000                 291 4
+DARTER      DH MCCLINTOCK    S B 06214 08084 48   1   1    4400                 227 3
+ROCK        JJ FLACHSENHAR   S P 06224 08124 52   5               5    39000    274 3
+SAWFISH     AB BANISTER      S P 06224 08154 55   3   1    1900   1     9500    276 7
+SUNFISH     EE SHELBY        S P 06224 08024 40   5   4   18500   1     6600    281 7
+TILEFISH    RM KEITHLY       S P 06224 08154 55   1   1    1700                 307 2
+POMFRET     FC ACKER         N P 06234 08164 54   3                             391 1
+SKATE       WP GRUNER JR     S P 06234 08074 45   4   3   13300   1     7500    305 5
+TAUTOG      TS BASKETT       S P 06234 08144 48   4   2    4300                 19912
+DRUM        MH RINDSKOPF     S P 06244 08144 51   1                             22810
+SNOOK       GH BROWNE        N P 06244 08144 51   3               1     6600    279 6
+BONEFISH    LL EDGE          S F 06254 08134 49   5   2   12800   1     7500    223 5
+CERO        EF DISSETTE      S B 06264 08204 56   2   1    8000                 225 5
+COBIA       AL BECKER        S P 06264 08144 49   6   5   24300                 245 1
+PERCH 2     BC HILLS         N P 06274 08264 59             100                 313 2
+ROBALO      MM KIMMEL          F 06274 ***** 29                                 273 3
+ANGLER      FG HESS          S F 06294 08234 54   2               1     8800    240 4
+CABRILLA    KR WHELAND       S F 06294 08184 49   1   1    1700                 288 5
+HOE         VB MCCREA        N P 06294 08234 55   2                             258 5
+LAPON       LT STONE         S F 06294 08104 42   5   3   18000   2    23400    260 5
+SAURY       AH DROPP         N P 06294 08224 54                                 18910
+NAUTILUS    GA SHARP         S F 06304 07274 27                                 16811
+PERMIT      DA SCHERER       S P 06304 08134 45   1   1     800                 17813
+CABRILLA    WC THOMPSON      S F 07034 08194 47   4   4   27900                 288 5
+COD         JA ADKINS        S F 07034 08254 53  11   4    9000   1     4000    224 4
+SANDLANCE   ME GARRISON      S F 07034 08194 45   4   1    7500   2     8000    381 3
+STERLET     OC ROBBINS       S P 07044 08264 53   5   4   14200                 392 1

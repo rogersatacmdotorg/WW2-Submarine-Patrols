@@ -1,0 +1,43 @@
+DRUM        RH RICE          N P  7102  9022 54   3               1     4000    228 2
+GREENLING   HC BRUTON        S P  7102  9012 53   5   2   24000   1     4800    213 2
+PICKEREL    BE BACON JR      S B  7102  8262 47   3                             177 5
+GUDGEON     WS STOVALL JR    S P  7112  9022 53   4   4   35000                 211 4
+PERMIT      WG CHAPPLE       N P  7122  8302 50                                 178 6
+GRENADIER   BL CARR          S P  7132  9182 67   1   1   15000                 210 3
+TUNA        AH HOLTZ         N D  7132  8232 42                                 203 3
+GRAYLING    E  OLSEN         S P  7142  8262 43   1   1   10000                 209 3
+S 35        JE STEVENS       N D  7142  8122 29                                 140 3
+S 39        FE BROWN           F  7142  * *  21                                 144 5
+GRAYBACK    WA SAUNDERS      N F  7152  9032 51   1                             208 3
+S 18        JH NEWSOME       N D  7152  8022 18                                 123 5
+S 23        HE DURYEA        N D  7152  8182 34   1                             128 3
+S 28        JD CROWLEY       N D  7152  8182 34                                 133 2
+SILVERSIDES CC BURLINGAME    S P  7152  9082 56   6   3   15300   1     5700    236 2
+TAUTOG      JH WILLINGHAM JR S F  7172  9102 57   1   1    7000                 199 3
+SKIPJACK    JW COE           N F  7182  9042 49   3               1     5000    184 4
+POMPANO     WM THOMAS        S P  7192  9122 55   5   3    9000                 181 3
+S 46        RC LYNCH JR      N B  7202  8152 26                                 157 2
+SALMON      EB MCKINNEY      N F  7212  9082 49   1                             182 4
+CUTTLEFISH  EE MARSHALL      S P  7232  9202 69   6   2   29600   1     1500    171 3
+S 44        JR MOORE         S B  7242  8232 30   1   1    7100                 155 3
+TAMBOR      SH AMBRUSTER     S P  7242  9192 57   4   2   12000   1    10000    198 3
+SEAWOLF     FB WARDER        S F  7252  9152 52   6   2    8100   1     7000    197 6
+SWORDFISH   AC BURROWS       N F  7272  9212 55   3                             193 5
+HADDOCK     AH TAYLOR        S P  7282  9192 52   4   3   24300                 231 1
+S 38        HG MUNSON        S B  7282  8222 25   1   1    8000                 143 7
+S 47        JW DAVIS         S B  7282  9222 56   1   1    7100                 158 3
+SAURY       LS MEWHINNEY     S B  7312  9232 55   2   1   10000   1     9000    189 4
+BASS        AH DROPP         N A     2  8  2 23                                 164 4
+S 11        WB PERKINS       N A     2  8  2 19                                 116 6
+S 13        DL WHELCHEL      N A     2  8  2 25                                 118 3
+S 14        CE LOUGHLIN      N A     2  8  2 24                                 119 4
+GROWLER     HW GILMORE       S P  8052  9232 49   8   4   26000                 215 2
+GUARDFISH   TB KLAKRING      S P  8062  9152 40  10   6   50000   1     7000    217 1
+S 41        IS HARTMAN       S B  8072  9022 25   3   1    1500   2     8000    146 4
+ARGONAUT 1  JR PIERCE        N P  8082  8262 18                                 166 2
+NAUTILUS    WH BROCKMAN JR   S P  8082  8252 18   2   2    5000                 168 2
+SNAPPER     HE BAKER         N F  8082 10032 79   1                             185 4
+HALIBUT     PH ROSS          N P  8092  9232 45                                 232 1
+SEAL        KC HURD          N F  8102 10022 53   3               1     4000    183 4
+S 30        FW LAING         N D  8122  9132 32                                 135 4
+FLYINGFISH  GR DONAHO        S P  8152  9182 31   3         400   1    29300    229 2

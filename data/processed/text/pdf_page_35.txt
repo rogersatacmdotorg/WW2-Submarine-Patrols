@@ -1,0 +1,43 @@
+TREPANG     RM DAVENPORT     S P 11164 12224 35   4   4   35000                 412 2
+RAYA        AH HOLTZ         N F 11194  1125 55   1               2     8000    318 2
+PIRANHA     HE RUBLE         S P 11194  1135 52   2                             389 3
+SEADEVIL    RE STYLES        S P 11194  1115 54   5   2   17500   2    33800    400 2
+SEAOWL      CL BENNETT       S P 11194  1155 54   2   1    1600                 405 1
+SEAPOACHER  FM GAMBACORTA    N P 11194  1135 52                                 406 1
+APOGON      AC HOUSE JR      N P 11204  1055 46   1               1     6500    308 6
+WHALE       JB GRADY         S P 11214  1155 54             400                 23910
+HOE         MP REFO III      N F 11234  1135 50   2               1     1500    258 7
+LAPON       DG BAER          N F 11234  1215 56   3                             260 7
+HAMMERHEAD  JC MARTIN        S F 11254  1175 52   4   1    5000                 364 3
+PADDLE      JP FITZPATRICK   S F 11254  1185 53   3   2   10800                 263 7
+GUARDFISH   DT HAMMOND       N P 11264  1265 60                                 21710
+SEAROBIN    PC STIMSON       S P 11264  1295 62   3   1    4000                 407 1
+SEADOG      VL LOWRANCE      N P 11294  2055 68   1                             401 2
+COBIA       AL BECKER        S F 12014  1245 54   1   1     700                 245 3
+BERGALL     JM HYDE          S F 12024 12234 21   2   1   12500   1    11500    320 2
+DACE        OR COLE JR       S F 12024  1265 56   4   1    4000   1     4000    247 6
+SEADRAGON   JH ASHLEY JR     N P 12034  2025 60   1                             19412
+ANGLER      H  BISSELL JR    N P 12044  2155 72                                 240 6
+BALAO       MF RAMIREZ DE ARSS P 12044  1195 42   2   2   11200                 285 7
+GAR         M  FERRARA       N F 12044 12284 24                                 20615
+ROCK        JJ FLACHSENHAR   N F 12044  2065 63                               1 274 5
+SPOT        WS POST JR       S P 12044  1305 55   7   4   11200                 413 1
+TINOSA      RC LATHAM        S P 12044  1305 56                                 283 8
+STINGRAY    HF STONER        S F 12064 12314 27                                 18615
+DRUM        FM EDDY          N P 12074  1175 42   2                             22812
+ICEFISH     RW PETERSON      N P 12084  1205 42                                 367 2
+GUITARRO    TB DABNEY        N F 12114  3155 83   1               1     7500    363 4
+GURNARD     ND GAGE          N F 12114  2015 51                                 254 8
+KRAKEN      TH HENRY         N F 12124  2145 64   2                           1 370 1
+ASPRO       WA STEVENSON     S P 12124  2115 59   3   1    8000   1     7500  4 309 6
+CROAKER     WB THOMAS        N P 12134  2125 60                                 246 3
+SEALION 2   CF PUTMAN        S F 12144  1245 43   2   1   15800                 315 4
+BLUEBACK    MK CLEMENTSON    N P 12164  2155 61                               4 326 1
+PUFFER      CR DWYER         S P 12164  1175 30  11   4   18900   3     9300    268 6
+SAWFISH     DH PUGH          N P 12174  2015 47                               1 276 9
+TAUTOG      TS BASKETT       S P 12174  2015 42   5   3    8500                 19913
+BARB        EB FLUCKEY       S P 12194  2155 56  13   8   60000   4    26500    22011
+BLUEGILL    EL BARR JR       N F 12194  2105 52                                 242 4
+BREAM       JL MCCALLUM      N F 12194  2105 52                                 243 4
+SEAFOX      RC KLINKER       N P 12204  2055 46   2                           1 402 2
+SWORDFISH   KE MONTROSS        P 12214   * *                                    19313

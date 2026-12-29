@@ -1,0 +1,43 @@
+SAILFISH    RE WARD          S P 11173  1064 49   4   3   35700   1     7100    19210
+GATO        RJ FOLEY         S B 11183  1104 54   7   3   21100   1     4500    212 7
+BONEFISH    TW HOGAN JR      S P 11223 12193 27   6   3   16600   1      700    223 2
+ASPRO       HC STEVENSON     S P 11243  1024 39   8   3   25600   4    31400    309 1
+PUFFER      FG SELBY         S F 11243  1124 49   5   1    1500   4    31100    268 2
+NARWHAL     FD LATTA         S P 11253 12183 23   1   1    4000                 167 8
+POGY        RM METCALF       S P 11253 12223 29   3   3   19500                 266 4
+S 35        RB BYRNES        N D 11263 12303 20                                 140 8
+MUSKALLUNGE MP RUSSILLO      S P 11273  1214 56   3   1    8200   2    13600    262 2
+GURNARD     CH ANDREWS       S P 11283  1084 40   6   2   11000   2    18000    254 4
+POMPON      EC HAWK          N F 11293  1244 60             100                 267 3
+FLYINGFISH  RD RISSER        S P 11303  1284 59   2   2   15800                 229 8
+CABRILLA    DT HAMMOND       S F 12013  1224 52   2   1    4100   1     3800    288 2
+GRAYBACK    JA MOORE         S P 12023  1034 33   9   6   24000   2    11000    208 9
+SILVERSIDES JS COYE JR       S P 12043  1154 42   9   3   18500   2     8000    236 8
+TARPON      TB OAKLEY JR     N P 12043  1124 39   1                             17510
+S 47        FE HAYLER        N D 12073  1034 26                                 158 6
+HAKE        CC COLE          N B 12083  1154 38   2               1     8500    256 3
+BATFISH     WR MERRILL       S P 12113  1314 50   2   2   15700                 310 1
+RATON       JW DAVIS         S F 12113  1284 45   4   2   18000   1     6000    270 2
+RAY         BJ HARRAL        S F 12113  1184 32   3   2   17900   1    10800    271 2
+TAUTOG      WB SIEGLAFF      S P 12123  1314 49   7   2    9700   3    20000    199 9
+CERO        EF DISSETTE      N B 12133  1114 29                                 225 2
+STURGEON    CL MURPHY JR     S P 12133  2054 55   7   3   19200   2     9300    187 9
+HADDO       J  CORBUS        N B 12143  2044 53                                 255 4
+HADDOCK     JP ROACH         N P 12143  2054 53   1               1    22500    231 8
+HALIBUT     IJ GALANTIN      N P 12143  2084 50   1                             232 8
+SEADRAGON   RL RUTTER        S P 12143  1304 46   3   1    7400   2    15600    194 9
+TULLIBEE    CF BRINDUPKE     S P 12143  2104 58   3   1    2500                 284 3
+FINBACK     JA TYREE JR      S P 12153  2114 58   1   1   10200                 230 7
+GAR         GW LAUTRUP JR    S P 12163  2084 55   5   3   21500   2    10200    20610
+KINGFISH    VL LOWRANCE      S F 12163  1284 42   5   3   22300   2    15300    234 6
+S 46        G  CAMPBELL      N D 12163  1174 33                                 157 5
+SCAMP       WG EBERT         S B 12163  2064 52   2   1   10000                 277 6
+RASHER      WR LAUGHON       S F 12193  1234 36   4   1    7200   1     4500    269 2
+BLUEFISH    GE PORTER        S F 12203  1174 27   3   2   20100                 222 3
+GREENLING   JD GRANT         S P 12203  1274 39   1   1    1900                 213 8
+DARTER      WS STOVALL JR    N B 12213  2274 66   1               1     7500    227 1
+SALMON      NJ NICHOLAS      N P 12213  2134 59   1               1     4000    182 9
+SAURY       AH DROPP         N P 12213  2214 62                                 18910
+WHALE       AC BURROWS       S P 12213  2034 44   3   2   14000   1     7000    239 6
+SEAWOLF     RL GROSS         S P 12223  1274 36   7   4   24000   3    14000    19712
+ARCHERFISH  GW KEHL          S P 12233  2144 53   3   1    9000                 311 1

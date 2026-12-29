@@ -1,0 +1,43 @@
+PINTADO     R  BUDD          S P  6015  7145 41                              12 387 5
+SEAROBIN    PC STIMSON       S P  6015  8095 65   7   4    5600               1 407 3
+SPOT        JM SEYMOUR       N P  6015  7295 58             300                 413 3
+THREADFIN   JJ FOOTE         S P  6015  7285 53   2   1    5200   1     4000  3 410 3
+TRUTTA      FP HOSKINS       S P  6025  7185 46            4700               1 421 2
+CABRILLA    HC LAUERMAN      S F  6035  8035 58                               6 288 8
+SEAFOX      RC KLINKER       S P  6075  7295 49                              10 402 4
+BARB        EB FLUCKEY       S P  6085  8025 54   7   3   11200                 22012
+CARP        JL HUNNICUTT     S P  6085  8085 54   9   5    9800   4     2200    338 1
+MORAY       FL BARROWS       S P  6085  8065 52   2   1     600                 300 1
+HARDHEAD    FA GREENUP       S F  6095  7175 33   2   2    2500                 365 5
+ANGLER      H  BISSELL JR    N P  6125  8095 56   1                             240 7
+BESUGO      HE MILLER        N F  6135  7255 42                                 321 5
+GUNNEL      GE ONEIL JR      N P  6135  7245 41   1                             253 8
+THORNBACK   EP ABRAHAMSON    N P  6135  8085 52   1         100          100    418 1
+BLACKFISH   RC GILLETTE      S P  6145  8145 57                               6 22112
+TREPANG     AR FAUST         S P  6155  7315 47   5   3    3700              10 412 5
+WHALE       FH CARDE JR      S P  6155  8255 68                              15 23911
+SEAPOACHER  CF LEIGH         S P  6165  8115 54            1400                 406 4
+SPRINGER    RK KEFAUVER      S P  6165  7275 40                               9 414 3
+KINGFISH    TD KEEGAN        N P  6175  8145 55             200                 23412
+POMPON      JA BOGLEY        N P  6185  7225 34                                 267 9
+RAYA        BC JARVIS        S F  6205  7315 41   2   1     700          800    318 5
+BLOWER      NP WATKINS       N F  6205  7265 35   3                             325 3
+CABILAN     WB PARHAM        S P  6205  8175 56   1                          17 252 6
+LIONFISH    BM GANYARD       S P  6205  8225 58   3   1    1400                 298 2
+BECUNA      WJ BUSH          N F  6215  7275 36   1                             319 5
+HAMMERHEAD  FM SMITH         S F  6215  8215 60   2   1    1100               1 364 7
+RATON       GF GUGLIOTTA     N F  6225  7235 32                                 270 8
+RASHER      CD NACE          N F  6235  8195 53                                 269 8
+RUNNER 2    RH BASS          S P  6235  7245 30   2   1     600                 476 1
+HADDOCK     AR STROW         S P  6245  8155 51                               1 23113
+ASPRO       JH ASHLEY JR     S P  6255  8135 49   1   1     500               2 309 7
+BLUEFISH    GW FORBES JR     S F  6255  7295 33   1   1    2000                 222 9
+BATFISH     WL SMALL         S P  6265  8265 58                               3 310 7
+COD         EM WESTBROOK JR  S F  6265  8135 47   1        2200                 224 7
+CERO        R  BERTHRONG     S P  6275  7305 33                               3 225 8
+ARGONAUT 2  JS SCHMIDT       S P  6285  8215 52                               1 475 1
+LIZARDFISH  OM BUTLER        S F  6285  8065 39            1200                 373 2
+CROAKER     WB THOMAS        N F  7015  8225 47                                 246 6
+SENNET      CR CLARK         S P  7015  8095 34   5   4   24500                 408 4
+POGY        JM BOWERS        S P  7025  8215 47   5   2   12500   1    10000    26610
+POMFRET     JB HESS          S P  7025  8315 59             500               5 391 6

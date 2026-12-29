@@ -1,0 +1,43 @@
+SALMON      HK NAUMAN        S P  9244 11034 38   3 0.3    3300   2     2000    18211
+SILVERSIDES JS COYE JR       S P  9244 11234 60   1                      200    23611
+TANG        RH OKANE         S P  9244   * * 30  13  13  107300                 306 5
+TRIGGER     FJ HARLFINGER II S P  9244 11204 49   1 0.3    3300               1 23710
+BESUGO      TL WOGAN         S P  9264 11054 39   2   1     700   1    10300    321 1
+CABILAN     KR WHELAND       S P  9264 11134 46   1   1    2200                 252 3
+SAILFISH    RE WARD          S P  9264 12114 70   4   1     800   1      900 12 19212
+SEAWOLF     AM BONTIER         B  9294   * *                                    19715
+BLACKFIN    GH LAIRD JR      S P  9304 12044 60   2   1    4000   1    10000    322 1
+RONQUIL     HS MONROE        S P  9304 11284 57   2         300                 396 2
+BREAM       WG CHAPPLE       S F 10024 11224 50   4 0.5    5000 2.5    25300    243 3
+PADDLE      JP FITZPATRICK   S P 10034 11014 29   2   2    1100                 263 6
+SPADEFISH   WJ GERMERSHAUSEN S P 10034 11304 55   2   2    5200          200    411 2
+SEAFOX      RC KLINKER       S P 10044 11234 49   2   2    8000                 402 1
+GREENLING   JD GERWICK       S P 10054 11234 48   4   3    9900                 21311
+BILLFISH    VC TURNER        S P 10064 11274 53   5         100   3    12000    286 6
+RATON       MW SHEA          S F 10064 12014 55  13   8   57200   2    11800    270 6
+BATFISH     JK FYFE          S P 10084 12014 53   6   2    5000   1     4300    310 5
+GUITARRO    ED HASKINS       S F 10084 11164 38   5 3.5   28200 0.5     6300    363 3
+HADDOCK     JP ROACH         S P 10084 12104 60   2               2    10700    23110
+HALIBUT     IJ GALANTIN      S P 10084 12014 49   3   1   10000   1     4000    23210
+TUNA        EF STEFFANIDES JRN P 10084 12024 52   1                             20312
+ATULE       JH MAURER        S P 10094 12104 60   5   5   26700                 403 1
+GURNARD     ND GAGE          S F 10094 11174 38   6   1    5000   1     5000    254 7
+JALLAO      JB ICENHOWER     S P 10094 12094 61   2   1    5200                 368 1
+PINTADO     BA CLAREY        S P 10094  1015 74   5   4   21300   1    28000    387 3
+NAUTILUS    GA SHARP         S B 10104 11204 41                                 16813
+SEAL        JH TURNER        S P 10104 11294 50   2   2   10000                 18312
+NARWHAL     WG HOLMAN        S B 10114 11024 22                                 16715
+KINGFISH    TE HARPER        S P 10124 11284 46   3   2    7500                 234 9
+POGY        PG MOLTENI JR    N P 10134 12024 48                                 266 7
+SARGO       PW GARNETT       N P 10134 12064 53   1                      500    18812
+PILOTFISH   AG SCHNABLE      N P 10144 12104 56   2               1     4000    386 3
+SCAMP       JC HOLLINGSWORTH   P 10164   * *                                    277 8
+MUSKALLUNGE LA LAJAUNIE JR   N F 10194 12144 56   1                             262 5
+GROWLER     TB OAKLEY JR       F 10204   * *                                    21511
+HAKE        FE HAYLER        S F 10204 12164 57   2               1     5200    256 7
+GUNNEL      GE ONEIL JR      S F 10214 12284 65   5   3   14600   2    11300    253 7
+HARDHEAD    FA GREENUP       S F 10214 12054 45   3   2    9800   1     7500  2 365 2
+SKIPJACK    RS ANDREWS       N P 10224 12114 49   2         300   1     3000    18410
+ALBACORE    HR RIMMER          P 10234   * *                                    21811
+PETO        RH CALDWELL JR   S P 10234 11204 43   6   4   28000   1     4000    265 7
+SPADEFISH   GW UNDERWOOD     S P 10234 12114 49   5   4   33200   1    10000    411 2

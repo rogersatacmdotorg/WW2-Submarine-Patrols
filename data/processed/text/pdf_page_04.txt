@@ -1,0 +1,37 @@
+STURGEON    WL WRIGHT        N F 12081 12251 17   1                             187 1
+SWORDFISH   CC SMITH         S F 12081 12271 19   9   4   31700   1     9200    193 1
+S 40        N  LUCKER JR     N F 12091 12181  9                                 145 1
+SEARAVEN    TC AYLWARD       N F 12091  1192 41   2                             196 1
+SHARK 1     L  SHANE JR      N F 12091 12211 12                                 174 1
+SKIPJACK    CL FREEMAN       N F 12091  1142 36   2                             184 1
+TARPON      L  WALLACE       N F 12091  1112 33   1                             175 1
+GUDGEON     EW GRENFELL      S P 12111  1302 50   3   2    6400                 211 1
+PERCH 1     DA HURT          S F 12111  1172 38   4   1    5000                 176 1
+PERMIT      AM HURST         N F 12111 12201  9                                 178 1
+S 39        JW COE           S F 12111 12211 18   1   1    5000                 144 1
+STINGRAY    RS LAMB          N F 12111 12241 13                                 186 1
+POLLACK     SP MOSELEY       S P 12131  1212 39   6   3   16000                 180 1
+PLUNGER     DC WHITE         S P 12141  2042 52   1   1    7200                 179 1
+SEAL        KC HURD          S F 12141  2052 53   1   1    5000                 183 1
+POMPANO     LS PARKS         S P 12181  1312 43   3   1   16500                 181 1
+S 37        JC DEMPSEY       N F 12191  1232 35                                 142 2
+S 40        N  LUCKER JR     N F 12191  2032 42   1                             145 2
+SNAPPER     HL STONE         N F 12191  2102 53   5                             185 1
+SALMON      EB MCKINNEY      S F 12201  2132 55   3   1    1500                 182 1
+PERMIT      AM HURST         N F 12221 12271  6   1                             178 2
+PORPOISE    JA CALLAGHAN     N F 12221  1302 39   2                             172 1
+SAILFISH    RG VOGE          S F 12221  2142 55   3               1     7500    192 2
+DOLPHIN     GB RAINER        N P 12241  2032 42                                 169 1
+S 41        GM HOLLEY        N F 12241  1252 31                                 146 1
+SHARK 1     L  SHANE JR        F 12261  * *  43                                 174 2
+TAUTOG      JH WILLINGHAM JR N F 12261  2102 41   1                             199 1
+STURGEON    WL WRIGHT        S F 12291  2132 46   4   3   20000                 187 2
+PERMIT      AM HURST         N F 12301  2062 38                                 178 3
+S 36        JR MCKNIGHT JR   S F 12301  * *  26   1   1    5000                 141 2
+S 39        JW COE           N F 12301  1222 23   1                             144 2
+SEADRAGON   WE FERRALL       S F 12301  2132 45  13   2   10000                 194 1
+STINGRAY    RJ MOORE         S F 12301  2112 44   1   1   10700                 186 2
+THRESHER    WL ANDERSON      S P 12301  2262 58   2   1    4500                 200 2
+PICKEREL    BE BACON JR      S F 12311  1292 30   2   2   10000                 177 2
+PIKE        WA NEW           N F 12311  1242                                    173 2
+SEAWOLF     FB WARDER        N F 12311  1092 10                                 197 2

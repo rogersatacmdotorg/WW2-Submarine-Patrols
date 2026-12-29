@@ -1,0 +1,43 @@
+TARPON      L  WALLACE       N F  1252  3052                                    175 2
+TRITON      WA LENT          S P  1252  3172 52   5   2   12000   2    15000    201 2
+TUNA        JL DETAR         S P  1252  3202 54   5   1    6000   3     5500    203 1
+SEARAVEN    TC AYLWARD       S F  1282  3122 43   4   1    1500                 196 2
+CUTTLEFISH  MP HOTTEL        N P  1292  3242 54   2                             171 1
+SKIPJACK    CL FREEMAN       N F  1292  3102 40   2                             184 2
+SCULPIN     LH CHAPPELL      S F  1302  2282 29   6   1    1500   1     7500    191 2
+BARRACUDA                    N A     2     2 16                                 163 3
+S 11        WB PERKINS       N A     2     2 17                                 116 3
+S 11        WB PERKINS       N A     2     2                                    116 4
+S 21        JA BOLE JR       N A     2     2 14                                 126 2
+S 29        ET SANDS         N A     2     2 16                                 134 2
+S 14        CE LOUGHLIN      N A  2  2  2  2 10                                 119 2
+GAR         D  MCGREGOR      S P  2022  3282 54   2   1   10000                 206 1
+NARWHAL     CW WILKINS       S P  2022  3282 54   3   2   12000                 167 1
+S 37        JC DEMPSEY       S F  2022  2212 18   5               1     2100    142 3
+PERCH 1     DA HURT            F  2032  * *  28   1                             176 2
+GRENADIER   AR JOYCE         N P  2042  3232 48   1               1     5000    210 1
+S 41        GM HOLLEY        S F  2042  3102 34   1   1    5000                 146 2
+PIKE        WA NEW           N F  2052  3282 51   1                             173 3
+SARGO       TD JACOBS        S F  2052  2222 25                                 188 2
+PICKEREL    BE BACON JR      N F  2072  3192                                    177 3
+S 18        WJ MILLICAN      N D  2072  2282 20                                 123 2
+S 23        JR PIERCE        N D  2072  2172 10                                 128 1
+SPEARFISH   RF PRYCE         N F  2072  3012 27   2                             190 2
+GRAMPUS 1   ES HUTCHINSON    S P  2082  4042 48   5   2   20000                 207 1
+SAURY       JL BURNSIDE JR   N F  2082  3172 38                                 189 2
+PORPOISE    JR MCKNIGHT JR   N F  2092  3302 49   1               1     5000    172 2
+S 40        N  LUCKER JR     N F  2112  3092 26                                 145 3
+S 39        JW COE           S F  2142  3182 32   1   1    5000                 144 3
+GRAYBACK    WA SAUNDERS      S P  2152  4102 54   4   2   11800                 208 1
+SEAWOLF     FB WARDER        S F  2152  4072 51   8   3   14000   5    30000    197 4
+POLLACK     SP MOSELEY       S P  2182  4082 49   3   1    5400                 180 2
+SAILFISH    RG VOGE          S F  2192  3192 28   2               1    10000    192 3
+SEAL        KC HURD          S F  2192  4092 48   4   2   10000                 183 2
+SALMON      EB MCKINNEY      S F  2202  3232 31   5               1     7500    182 2
+GUDGEON     EW GRENFELL      S P  2222  4152 52   4   2   15000                 211 2
+PERMIT      WG CHAPPLE       N F  2222  4072 44   3                             178 4
+S 38        HG MUNSON        N F  2222  3132 19   2               1     7500    143 4
+S 37        JR REYNOLDS      N F  2252  3172 21                                 142 4
+S 17        BJ HARRAL        N A  2282  3062  6                                 122 2
+S 17        BJ HARRAL        N A     2     2                                    122 3
+S 16        OE HAGBERG       N A     2  3  2  8                                 121 2

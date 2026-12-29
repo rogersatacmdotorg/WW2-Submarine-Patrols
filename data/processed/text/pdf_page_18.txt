@@ -1,0 +1,43 @@
+TUNA        AH HOLTZ         N B  5123  6283 47                                 203 7
+GROWLER     AF SCHADE        S B  5133  6303 48   2   1    4500   1     7400    215 5
+S 41        IS HARTMAN       S D  5153  6153 31   3   2    6200                 146 6
+GREENLING   JD GRANT         S B  5173  7083 52   4   1    5400   1    10200    213 6
+SAILFISH    JR MOORE         S P  5173  7033 49   2               2    11000    192 8
+SEAWOLF     RL GROSS         S P  5173  7123 56   5   1    4300   1     1000    197 9
+SILVERSIDES CC BURLINGAME    S B  5173  7013 44   2   1   10000                 236 5
+GRAYLING    JE LEE           S F  5183  7063 50   5   1    5600   1     8700    209 7
+HADDO       WA LENT          N A  5183  6233 37                                 255 2
+S 30        WA STEVENSON     S D  5243  6223 29   2         100   1    10000    135 7
+SCULPIN     LH CHAPPELL      N P  5243  7043 41   5         100   2     9000    191 7
+GUARDFISH   NG WARD          S B  5253  8023 70   2   1    4000   1     7000    217 5
+TUNNY       JA SCOTT         S P  5253  7143 50   3   1    3100   1     9300    282 3
+HAKE        JC BROACH        N A  5273  7173 51                                 256 2
+HOE         VB MCCREA        S P  5273  7113 45   2   1    9500   1     5900    258 1
+RUNNER 1    JH BOURLAND        P  5273  * *                                     275 3
+SARGO       ES CARMICK       S B  5273  7093 43   5   1    6600   2    12300    188 7
+TROUT       AH CLARK         S F  5273  7203 59   4   3   17200   1     4200    202 9
+SCORPION    WN WYLIE         N P  5293  7153 48   2               2     8000    278 2
+FLYINGFISH  FT WATKINS       S P  6023  7273 55   2   1    8700   1     8600    229 6
+GUNNEL      JS MCCAIN JR     S P  6023  7033 31   3   3   15600                 253 2
+S 33        CB STEVENS JR    N D  6043  7023 27   1         300                 138 7
+JACK        TM DYKERS        S P  6053  7153 40   6   3   24300   1     6000    259 1
+SPEARFISH   GA SHARP         N P  6053  8013 57   3                             190 7
+POMPANO     WM THOMAS        S P  6063  7283 52   6         100   1     9100    181 6
+DRUM        BF MCMAHON       S B  6073  7203 49   1   1    8700                 228 6
+HARDER      SD DEALEY        S P  6073  7103 33   7   3   15400   4    27100    257 1
+SEARAVEN    H  CASSEDY       N P  6073  7293 43                                 196 7
+BARB        JR WATERMAN      N A  6083  7243 41                                 220 5
+BLACKFISH   E  OLSEN         N A  6083  7263 48                                 221 5
+SNOOK       CO TRIEBEL       S P  6093  7183 40   5   1   17600   3    24500    279 2
+HALIBUT     PH ROSS          S P  6103  7283 49   1               1    10500    232 5
+GURNARD     CH ANDREWS       S P  6123  7263 43   9   3   15600   5    43500    254 2
+STINGRAY    OJ EARLE         N P  6123  7313 50                                 186 8
+STURGEON    HA PIECZENTKOWSK N P  6123  8023 51   1               1     5500    187 7
+PETO        WT NELSON        S B  6133  8043 53   2   1    2000   1    10000    265 2
+ALBACORE    OE HAGBERG       N B  6163  7313 45   4               1     6400    218 5
+S 35        HS MONROE        S D  6173  7253 38   1   1    8200                 140 6
+PLUNGER     RH BASS          S P  6183  7303 32   2   1    5100                 179 7
+GAR         PD QUIRK         N F  6193  7233 34   1               1      500    206 8
+GROUPER     MP HOTTEL        N B  6193  8033 46   3                             214 6
+THRESHER    HA HULL          S F  6193  7303 42   7   2   20000   3    18800    200 9
+PERMIT      WG CHAPPLE       S P  6203  7273 37   5   3   16100   2     8000    178 9

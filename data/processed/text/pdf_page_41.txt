@@ -1,0 +1,45 @@
+TENCH       TS BASKETT       S P  5115  6175 37   6   4   15800                 417 2
+TUNNY       GE PIERCE        S P  5115  7125 49   2                             282 9
+BERGANE     JM HYDE          S F  5125  6175 37             500          100    320 5
+BLUEBACK    MK CLEMENTSON    S F  5125  7205 62   3   1    1100   1     4700    326 3
+STEELHEAD   RB BYRNES        S P  5135  8035 74             100          100  1 280 7
+CHUB        CD RHYMES JR     S F  5145  6215 38   7   3    2700                 329 2
+QUEENFISH   FN SHAMER        N P  5145  7265 69             400                 393 5
+CROAKER     WB THOMAS        S F  5155  6055 22   2   2    5800                 246 5
+ICEFISH     RW PETERSON      S F  5155  7045 50                               6 367 4
+LOGGERHEAD  RM METCALF       N F  5155  7195 64   2                             374 1
+PADDLE      JP FITZPATRICK   S P  5155  7185 60   2         900                 263 8
+BOARFISH    EC BLONTS        N F  5165  6085 23   1               1    10000    327 3
+BUGARA      AF SCHADE        N F  5165  6205 40                                 331 2
+PIRANHA     DG IRVINE        S P  5175  7105 49   4   3    9800          500    389 5
+KRAKEN      TH HENRY         S F  5195  7035 45   4   3    3000         1000    370 3
+RONQUIL     RB LANDER        S P  5195  7265 67   2   1    4000                 396 5
+SEADEVIL    CF MCGIVERN      S P  5195  7155 54   1   1    2500              12 400 4
+TIGRONE     H  CASSEDY       S P  5195  7035 44             100              30 419 2
+DEVILFISH   SS MANN JR       N P  5205  7075 47   1                             292 3
+PUFFER      CR DWYER         S F  5205  7115 53             500                 268 8
+SEAOWL      WC HALL JR       S P  5205  7295 67   2   1    2600               6 405 3
+TIRANTE     GL STREET III    S P  5205  7195 57   4   3    7400                 420 2
+BULLHEAD    WT GRIFFITH      S F  5215  7025 43   4   2    1800   1     1300    332 2
+HACKLEBACK  FE JANNEY        N P  5215  7125 49                               1 295 2
+LAMPREY     LB MCDONALD      N F  5215  6295 40   2               1      600    372 2
+PILOTFISH   AG SCHNABLE      N P  5215  7145 51                                 386 5
+LAPON       DG BAER          N P  5235  7235 50                                 260 8
+CABEZON     GW LAUTRUP JR    S P  5255  7105 46   1   1    4000                 334 1
+DACE        OR COLE JR       S P  5255  7105 46   3   1    4400   1     1500    247 7
+PARCHE      WW MCCRORY       S P  5255  7285 59   3   2    7200   1     7900    384 6
+CARBONERO   CL MURPHY JR     N F  5265  7095 42                                 337 1
+BONEFISH    LL EDGE            P  5275   * *      2   2   14000                 223 8
+CREVALLE    EH STEINMETZ     S P  5275  7055 38   9   4    8500                 291 7
+SEADOG      ET HYDEMAN       S P  5275  7055 39   7   6   29500                 401 4
+SPADEFISH   WJ GERMERSHAUSEN S P  5275  7045 39   9   6   26100                 411 5
+APOGON      AC HOUSE JR      S P  5285  7145 48   4   4   12700          100    308 7
+MANTA       EP MADLEY        N P  5285  7155 46                                 299 1
+BOWFIN      AK TYREE         S P  5295  7045 37   3   2    6300                 287 9
+DENTUDA     JS MCCAIN JR     S P  5295  7285 58   2   1    4000          400    335 1
+FLYINGFISH  RD RISSER        S P  5295  7045 36   5   2    3200          100    22912
+TINOSA      RC LATHAM        S P  5295  7045 37   6   4   12100   1     4000 10 28311
+QUILLBACK   RP NICHOLSON     S P  5305  7245 53                               1 424 1
+REDFIN      CK MILLER        S P  5305  7105 36                                 272 6
+SILVERSIDES JC NICHOLS       S P  5305  7305 59                               2 23614
+HADDO       FC LYNCH         S P  5315  7165 46   7   6   18600                 255 9

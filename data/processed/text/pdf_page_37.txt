@@ -1,0 +1,43 @@
+BERGALL     JM HYDE          S F  1195  2175 28   5   1     900   3    52000    320 3
+FINBACK     RR WILLIAMS      N P  1205  3255 62                                 23012
+PILOTFISH   AG SCHNABLE      N P  1205  3255 64                                 386 4
+RASHER      BE ADAMS JR      N P  1205  3165 53   2               1     4000    269 6
+GUAVINA     RH LOCKWOOD      S F  1235  3055 42   3   2   20000   1     4000    362 5
+PAMPANITO   PE SUMMERS       S F  1235  2125 20   4   2   12500                 383 5
+PLAICE      CB STEVENS JR    N P  1235  3235 58   2               1     4400    390 4
+SCABBARDFISHFA GUNN          N P  1235  3175 52                          100    397 3
+HADDOCK     WH BROCKMAN JR   S P  1245  3195 51             200          300    23111
+LAGARTO     FD LATTA         S P  1245  3205 55   1   1     900          300    371 1
+BASHAW      HS SIMPSON       S F  1255  3125 47   3   1   10700          400    241 5
+BOWFIN      AK TYREE         S P  1255  3255 56   3   2    2700          300  2 287 7
+PIPER       BF MCMAHON       S P  1255  3305 60   3   1    2000                 409 1
+POMFRET     JB HESS          N P  1255  3305 62   2                           2 391 4
+STERLET     HH LEWIS         S P  1255  4045 66   2   2   15000                 392 3
+TREPANG     AR FAUST         S P  1255  3255 57   2   1    6100   1     2300    412 3
+SPIKEFISH   NJ NICHOLAS      N P  1265  3295 51   4               1     5000    404 2
+FLASHER     GW GRIDER        S F  1275  4135 75   1   1    2100                 249 6
+PINTADO     BA CLAREY        N F  1275  3205 51                                 387 4
+BRILL       HB DODGE         N F  1285  3315 62                                 330 1
+GATO        RM FARRELL       S P  1285  3135 45   2   2    4700                 21211
+PETO        RH CALDWELL JR   N P  1315  4095 67                                 265 8
+PIPEFISH    WN DERAGON       N P  1315  3265 53                                 388 4
+SHAD        LV JULIHN        N P  1315  3305 57                                 235 9
+THRESHER    JR MIDDLETON     N P  1315  4265 82   3                           1 20015
+TILEFISH    WF SCHLECH JR    S P  1315  3295 56   4   1     700                 307 5
+RAZORBACK   CD BROWN         N P  2015  3265 53   2         400                 394 3
+SEACAT      RH BOWERS        S P  2015  3245 52   3   1    2000          300    399 2
+SEGUNDO     JD FULP JR       S P  2015  3265 54   3   1    4000                 398 3
+TUNNY       GE PIERCE        N P  2035  4145 52             200               3 282 8
+BECUNA      HD STURR         S F  2045  3225 46   2   1    7500                 319 3
+HAWKBILL    FW SCANLAND JR   S F  2045  4065 58   3   2   12800                 366 3
+SPRINGER    R  KEFAUVER      S P  2045  3255 48   2   1    1500                 414 1
+BARBEL      CL RAGUET          F  2055   * *                                    316 4
+BLENNY      WH HAZZARD       S F  2055  3275 49   8   4   25500   2    20000    324 2
+MINGO       JR MADISON       N F  2065  4255 76                                 261 7
+SEADEVIL    RE STYLES        S P  2065  4205 63   6   6   17600               3 400 3
+SEAPOACHER  FM GAMBACORTA    N P  2075  3275 48                                 406 2
+SENNET      GE PORTER        S P  2075  3095 30   1   1    2000          300    408 2
+TENCH       WB SIEGLAFF      S P  2075  4135 55   1   1    4300               2 417 1
+CAVALLA     HJ KOSSLER       N F  2085  3255 46                                 244 4
+HOE         MP REFO III      S F  2085  3265 46   2   1    2300                 258 8
+RAYA        BC JARVIS        S F  2105  3275 46   3   3   13500                 318 3

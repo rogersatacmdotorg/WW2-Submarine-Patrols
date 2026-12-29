@@ -1,0 +1,43 @@
+S 44        JR MOORE         S B  4242  5232 29   2   1    1900                 155 1
+TAUTOG      JH WILLINGHAM JR S F  4242  6112 47   6   6   19500                 199 2
+GRAMPUS 1   ES HUTCHINSON    N P  4262  6172 51   1                             207 2
+PORPOISE    JR MCKNIGHT JR   N F  4262  6172 53   1                             172 3
+S 42        OG KIRK          S B  4262  5202 24   2   1    9800                 153 1
+S 38        HG MUNSON        N B  4282  5232 25                                 143 5
+SAURY       JL BURNSIDE JR   N F  4282  6282 61   2                             189 3
+SILVERSIDES CC BURLINGAME    S P  4302  6212 52   6   4   25600   1    10100    236 1
+BONITA 2    SG NICHOLS       N A     2  5  2 12                                 165 5
+POLLACK     SP MOSELEY       S P  5022  6162 45   2   1     900          100    180 3
+SALMON      EB MCKINNEY      S F  5032  6242 52   3   2    9800                 182 3
+GRAYBACK    WA SAUNDERS      N P  5042  6222 50                                 208 2
+S 40        N  LUCKER JR     N B  5042  6032 30                                 145 4
+PERMIT      WG CHAPPLE       N F  5052  6112 38   2                             178 5
+S 41        GM HOLLEY        N B  5062  6062 27                                 146 3
+S 39        FE BROWN         N B  5102  6062 27                                 144 4
+S 43        ER HANNON        N B  5112  6082 28                                 154 1
+S 45        IC EDDY          N B  5122  6192 38                                 156 1
+SEAL        KC HURD          S F  5122  7042 53   5   1    5000                 183 3
+SEAWOLF     FB WARDER        N F  5122  7122 51   7               1     4500    197 5
+S 46        RC LYNCH JR      N B  5132  6212 35                                 157 1
+DOLPHIN     RL RUTTER        S P  5142  7242 68   1               1     8000    169 2
+SWORDFISH   CC SMITH         S F  5152  7042 50   7   2   11900   2    11500    193 4
+S 18        JH NEWSOME       N D  5202  6292 51                                 123 4
+S 23        JR PIERCE        N D  5202  7042 43   1                             128 2
+S 28        JD CROWLEY       N D  5202  6292 40   1                             133 1
+TROUT       FW FENNO JR      N P  5212  6142 26                                 202 4
+NAUTILUS    WH BROCKMAN JR   S P  5242  7112 48   8   3   13200                 168 1
+GUDGEON     HB LYON          N P  5262  6142 20                                 211 3
+S 27        HL JUKES         N D  5272  * *  21                                 132 1
+STINGRAY    RJ MOORE         N F  5272  7152 50   1               1     9000    186 4
+NARWHAL     CW WILKINS       N P  5282  6122 15                                 167 2
+S 34        RA KEATING JR    N D  5282  6262 29   1                             139 2
+S 35        JE STEVENS       N D  5282  7012 35                                 140 2
+SNAPPER     HE BAKER         N F  5282  7162 49                                 185 3
+SCULPIN     LH CHAPPELL      S F  5292  7172 78   8   1    7000   4    30000    191 4
+PIKE        WA NEW           N P  5302  6092 11                                 173 5
+TARPON      L  WALLACE       N P  5302  6092  9                                 175 4
+S 12        F  MCMASTER      N A     2  6  2 16                                 117 6
+S 13        DL WHELCHEL      N A     2  6  2 20                                 118 1
+S 15        CO TRIEBEL       N A     2  6  2 20                                 120 2
+S 16        OE HAGBERG       N A     2  6  2 20                                 121 4
+S 16        OE HAGBERG       N A     2  6  2 16                                 121 5

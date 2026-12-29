@@ -1,0 +1,32 @@
+SHAD        EJ MACGREGOR     N A 12202  2123 44   4   2     600   1     1200    235 2
+S 28        JD CROWLEY       N D 12262  1213 27   2                             133 4
+GUDGEON     WS STOVALL JR    S F 12272  2183 53                                 211 6
+HADDOCK     AH TAYLOR        S P 12282  2173 51   4   2   13300                 231 3
+TROUT       LP RAMAGE        S P 12292  2253 58   5   2   10800   2    35100    202 7
+POLLACK     RE PALMER        N P 12312  2103 41   2               1     7000    180 5
+GRENADIER   JA FITZGERALD    S F  1013  2203 51   6   2    1300   1     7000    210 5
+GROWLER     HW GILMORE       S B  1013  2173 48   4   2    7900   1     6400    215 4
+WHALE       JB AZER          S P  1033  2023 30   4   2   19300   2    13100    239 2
+FLYINGFISH  GR DONAHO        S F  1063  2283 54   4   2   13000   1     7200    229 4
+GRAYLING    JE LEE           S F  1073  2243 49   5   3   14400                 209 5
+S 18        GH BROWNE        N D  1083  1313 23                                 123 8
+SWORDFISH   JH LEWIS         S P  1093  2233 46   2   1    4200                 193 7
+TARPON      TL WOGAN         S P  1103  2253 47   2   2   21000                 175 6
+STINGRAY    OJ EARLE         N P  1123  3083 55                                 186 6
+TUNNY       JA SCOTT         S P  1123  2203 43   5   2   16700   1    12800    282 1
+GATO        RJ FOLEY         S P  1133  2193 44   8   4   27600   1     7000    212 4
+POMPANO     WM THOMAS        S P  1163  2283 44   3               2    17300    181 4
+WAHOO       DW MORTON        S P  1163  2073 23   5   5   31900                 238 3
+RUNNER 1    FW FENNO JR      S P  1183  3073 48   7   3   19800   2    14200    275 1
+TUNA        AH HOLTZ         S B  1183  2183 31   8               3    20500    203 5
+ALBACORE    RC LAKE          S B  1203  3113 50   8   1    1300   1     1500    218 3
+GROUPER     RR MCGREGOR      N B  1213  3183 56   1                             214 4
+PICKEREL    AH ALSTON JR     S P  1223  3033 37   6   1    6100   1     4300    177 6
+THRESHER    WJ MILLICAN      S F  1253  2183 45   5   2   14000   2    24000    200 7
+SNAPPER     AR ST ANGELO     N B  1273  3143 46   3                             185 6
+S 23        HE RUBLE         N D  1283  2263 28                                 128 6
+SAWFISH     ET SANDS         S P  1313  3253 53   4   3   13300   1     4700    276 1
+BARB        JR WATERMAN      N A  2013  3093 37                                 220 3
+BLACKFISH   JF DAVIDSON      S A  2013  2223 22   1               1     1000    221 3
+SUNFISH     RW PETERSON      S P  2043  4033 58   3   2   12200   1    17000    281 2
+PERMIT      WG CHAPPLE       S P  2053  3163 38   5   2   10300   1     5600    178 7
