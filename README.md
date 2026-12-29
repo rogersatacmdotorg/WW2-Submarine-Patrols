@@ -1,6 +1,28 @@
+This is a dataset of all United States WW2 Submarine Patrols, WW2 Submarines, and WW2 Submarine Commanders.
+
 In October of 1945 COMSUBPAC put together a complete list of all WW2 submarine patrols. They used the high technology of 1945, a deck of punch cards with each card representing one patrol. They sorted, printed, and summed some of the columns to produce a final report printout on a tractor fed line printer then added a few typed column headings and totals.
 
 In 1964 this document was microfilmed (with one duplicate page and many shadows across the data) as is shown in the file Departure_List.pdf.
+
+This microfilm was processed in multiple steps:
+1. The pdf was made into individual text format card files.
+2. The text files are combined into a Departure_List.txt file through a provided .bat.
+3. A provided python program converts the data to a csv.
+4. Public data such as year of submarine build were added.
+
+Results are available in data/processed/csv and data/processed/pdf as:
+- Date_Departed.csv - csv version of Departure_List.txt
+
+- WW2_Submarine_Patrols.csv - MASTER DATA - added sequence, count, and pdf page number
+
+- All_WW2_Submarines.csv - pivot of master data
+- Lost_WW2_Submarines.csv - Only patrols of lost submarines
+- WW2_Submarine_Monthly_Results.csv - pivot of master data
+- WW2_Submarine_Area_Results.csv - pivot of master data
+- WW2_Results_by_Submarine.csv - pivot of master data
+- WW2_Results_by_Submarine_Build_Year.csv - pivot of master data
+- WW2_Submarine_Commanders.csv - pivot of master data
+
 
 Information from Page 1 of the pdf:
 Departure List
@@ -18,9 +40,9 @@ Note:
 - A patrol, even if ships are attacked, is called NOT sucessful unless tonnage was sunk or damaged or if no avaitor was rescued.
 
 The report was imported using the following key (Date_Departed_Key.txt):
-================================================================================
+
 DATA KEY & COLUMN SPECIFICATION: Date_Departed.pdf (85-Column Fixed-Width)
-================================================================================
+
 
 SOURCE DOCUMENT
   Title:       Departure List: Results of U.S. Submarine War Patrols Listed
