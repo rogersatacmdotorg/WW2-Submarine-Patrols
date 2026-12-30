@@ -1,4 +1,4 @@
-This is a dataset of all United States WW2 Submarine Patrols, WW2 Submarines, and WW2 Submarine Commanders.
+### This is a dataset of all United States WW2 Submarine Patrols, WW2 Submarines, and WW2 Submarine Commanders.
 
 In October of 1945 COMSUBPAC put together a complete list of all WW2 submarine patrols. They used the high technology of 1945, a deck of punch cards with each card representing one patrol. They sorted, printed, and summed some of the columns to produce a final report printout on a tractor fed line printer then added a few typed column headings and totals.
 
@@ -39,11 +39,11 @@ Note:
 - No mention of mine laying is made. 369 patrols show no contact.
 - A patrol, even if ships are attacked, is called NOT sucessful unless tonnage was sunk or damaged or if no avaitor was rescued.
 
-The report was imported using the following key (Date_Departed_Key.txt):
+#### The report was imported using the following key (Date_Departed_Key.txt):
 
 DATA KEY & COLUMN SPECIFICATION: Date_Departed.pdf (85-Column Fixed-Width)
 
-
+```console
 SOURCE DOCUMENT
   Title:       Departure List: Results of U.S. Submarine War Patrols Listed
                Chronologically by Date Underway for Patrol
@@ -125,7 +125,7 @@ SPECIAL SYMBOLS & OMISSIONS IN TRANSCRIPTION:
           footer (TOTALS FOR THE WAR / 1682 PATROLS) are omitted so every line
           in the output file is a uniform 85-character patrol record.
 
-
+```
 The report was split into individual text pages: pdf_page*.txt
 A bat script is provided to combine all text files: create_date_departed.bat
 Python code is provided to turn Date_Departed.txt into Date_Departed.csv
